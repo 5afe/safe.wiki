@@ -1,5 +1,3 @@
-# Product development process
-
 ## Team :bowling:
 
 - Software engineers :hammer_and_wrench:
