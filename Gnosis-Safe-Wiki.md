@@ -7,3 +7,4 @@ Welcome to the Gnosis Safe wiki!
 - SDf
 - asdf
 
+[link](./New-page-test)
