@@ -10,7 +10,7 @@
   - History is sorted by nonce, descending
 - [[Transactions states|Safe-transaction-states]]
 
-## Proposal
+## Decision
 
 - Clearly separate txs that are waiting for confirmations, which are pending and those that have been executed or cancelled.
 - Sections for each of those types: Queue and History
@@ -26,3 +26,12 @@
 ### History
 - Executed txs sorted by execution date, descending (Both incoming and outgoing)
 - Add cancelled txs in that list with their created timestamp
+
+## Reasons
+
+- This option won the Slack poll 6:5
+- Metamask does it that way which most current users should be familiar with. We conclude that users are used to it.
+- It brings the most important item to the top which is important on mobile screens.
+  - That’s also the reason why Metamask does it that way: The top item is the one that needs attention first (See Slack conversation with Jenny and Dan).
+- We don’t think a user test for this specifically is worth it right now. We would rather have this as part of another future test and then adjust if the other option is vastly preferred.
+- cf. [Slack](https://gnosisinc.slack.com/archives/CSPB31JHW/p1587483149005500)
