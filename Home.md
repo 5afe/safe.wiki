@@ -1,7 +1,17 @@
 # Gnosis Safe Wiki
 
+## Relevant links
+
 - [Gnosis Safe Discord Channel](https://discord.gg/FPMRAwK)
 - [Developer portal](docs.gnosis.io/safe/)
 - [Zenhub board on Zenhub Github](https://app.zenhub.com/workspaces/gnosis-safe-5c1b98250e13551e8aae81eb/board?filterLogic=any&repos=156711728)
 - [Zenhub board in Github](https://github.com/gnosis/safe#zenhub) (Requires [Zenhub extension](https://www.zenhub.com/extension))
+
+## Documentation (Process & discussions)
+
 - [[Product development process|Product-development-process]]
+- [[How to format amounts|How-to-format-amounts]]
+- [[How to format addresses|How-to-format-addresses]]
+- [[Safe transactions states|Safe-transaction-states]]
+- [[How should transactions be sorted|How-should-transactions-be-sorted]]
+- [[Assets vs. coins vs. tokens|Assets-vs.-coins-vs.-tokens]]
