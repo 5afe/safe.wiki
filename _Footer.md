@@ -1,1 +1,1 @@
-This is a custom footer
+[Wiki home](https://github.com/gnosis/safe/wiki)
