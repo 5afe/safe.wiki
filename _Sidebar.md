@@ -1,1 +1,1 @@
-This is a custom sidebar
+[Wiki home](https://github.com/gnosis/safe/wiki)
