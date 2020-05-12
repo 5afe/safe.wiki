@@ -15,3 +15,4 @@
 - [[Safe transactions states|Safe-transaction-states]]
 - [[How should transactions be sorted|How-should-transactions-be-sorted]]
 - [[Assets vs. coins vs. tokens|Assets-vs.-coins-vs.-tokens]]
+- [[Network requests and no internet connection|Network-requests-and-no-internet-connection]]
