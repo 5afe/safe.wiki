@@ -1,0 +1,27 @@
+## General
+
+- [Firebase analytics](https://firebase.google.com/docs/analytics) is used.
+- Default [user properties](https://support.google.com/firebase/answer/6317486?hl=en) are tracked.
+- [Personalized advertising features are disabled](https://firebase.google.com/docs/analytics/configure-data-collection?platform=ios#disable_personalized_advertising_features)
+
+
+## Custom user properties
+_[Docs](https://firebase.google.com/docs/analytics/user-properties)_
+
+#### `num_safes`
+- Integer
+- Should be the number of Safes that the user has added on their device.
+- Number is 0 after fresh install
+- Number is increased when adding a Safe to the device
+- Number is decreased when removing a Safe from the device.
+
+#### `push_info`
+- string
+- `unknown` if we haven't asked for push access yet (iOS only since we have push permission on Android by default)
+- `enabled` if we have push notification permission (or enabled it after previously denying)
+- `disabled` if the user denied push permission (or removed it after previously allowing)
+
+## Screen view tracking
+
+- [screen tracking](https://firebase.google.com/docs/analytics/screenviews) is enabled
+- Please set the screen name manually:
