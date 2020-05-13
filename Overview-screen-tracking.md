@@ -1,9 +1,28 @@
 | screen_name | Zeplin name | Sample screenshot | Comment |
 | ----------- | ----------- | ----------------- | ------- |
-| splash | Splash_Screen | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786885-8ad56180-9500-11ea-8352-0eb61a9764b9.png" height="200" /></kbd> |  |
-| launch | Launch | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786891-8c9f2500-9500-11ea-8900-382cbcf7504c.png" height="200" /></kbd> |  |
-| launch_terms | Onboarding_Terms | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786894-8dd05200-9500-11ea-9efe-edcf763a983d.png" height="200" /></kbd> |  |
-| assets_empty | Balances_Empty | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786896-8e68e880-9500-11ea-9987-f4c093b6e56c.png" height="200" /></kbd> |  |
-| transactions_empty | Transactions (No Safe Loaded) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786897-8f017f00-9500-11ea-95dd-63dc03c3af57.png" height="200" /></kbd> |  |
-| settings_safe_empty | Settings (No Safe Loaded) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786900-8f9a1580-9500-11ea-88c3-e6a1dba33f70.png" height="200" /></kbd> |  |
-| settings_app | App Settings (No Safe Loaded) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786901-9032ac00-9500-11ea-905c-1571282b599a.png" height="200" /></kbd> |  |
+| splash | Splash_Screen | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786885-8ad56180-9500-11ea-8352-0eb61a9764b9.png" height="100" /></kbd> |  |
+| launch | Launch | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786891-8c9f2500-9500-11ea-8900-382cbcf7504c.png" height="100" /></kbd> |  |
+| launch_terms | Onboarding_Terms | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786894-8dd05200-9500-11ea-9efe-edcf763a983d.png" height="100" /></kbd> |  |
+| assets_empty | Balances_Empty | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786896-8e68e880-9500-11ea-9987-f4c093b6e56c.png" height="100" /></kbd> |  |
+| assets_coins | Balances | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813435-bb7cc180-9527-11ea-94a9-717c91b29725.png" height="100" /></kbd> |  |
+| assets_collectibles_empty | Balances (Collectibles Empty State) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813350-a4d66a80-9527-11ea-9004-d8742a113411.png" height="100" /></kbd> |  |
+| assets_collectibles | Balances (Collectibles) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813391-b15ac300-9527-11ea-950f-90523cfc5ae8.png" height="100" /></kbd> |  |
+| assets_collectibles_details | Collectible Details | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813401-b4ee4a00-9527-11ea-9bdc-092e32049df0.png" height="100" /></kbd> |  |
+| safe_add_address | Enter_Safe_Address | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813425-ba4b9480-9527-11ea-8941-141da0236d42.png" height="100" /></kbd> |  |
+| safe_add_name | Enter_Name | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813430-bb7cc180-9527-11ea-8cad-173403a0927a.png" height="100" /></kbd> |  |
+| safe_add_ens | Enter ENS Name | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813438-bc155800-9527-11ea-954e-28ed6bfe80dd.png" height="100" /></kbd> |  |
+| transactions_empty | Transactions (No Safe Loaded) <br />Transactions (Empty State) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786897-8f017f00-9500-11ea-95dd-63dc03c3af57.png" height="100" /></kbd><kbd><img src="https://user-images.githubusercontent.com/1380529/81813941-642b2100-9528-11ea-8118-5e961571efe0.png" height="100" /></kbd> |  |
+| transactions | Transactions | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813567-ebc46000-9527-11ea-9c1d-bd6340f76ec9.png" height="100" /></kbd> |  |
+| transactions_details | Transaction details (Outgoing, awaiting) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813570-ec5cf680-9527-11ea-8bba-4df4ac003d05.png" height="100" /></kbd> |  |
+| transactions_details_advanced | Advanced (Transaction details) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813572-ecf58d00-9527-11ea-9caf-e7cd77b8fbc4.png" height="100" /></kbd> |  |
+| settings_app | App Settings (No Safe Loaded) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786901-9032ac00-9500-11ea-905c-1571282b599a.png" height="100" /></kbd> |  |
+| settings_app_advanced | App Settings (Advanced) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813576-ee26ba00-9527-11ea-8caa-e5172de477f6.png" height="100" /></kbd> |  |
+| settings_app_edit_fiat | Fiat Currency | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813577-ee26ba00-9527-11ea-95af-bc022d3bf0e5.png" height="100" /></kbd> |  |
+| settings_app_support | Get In Touch | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813579-eebf5080-9527-11ea-834f-40e31d676aa0.png" height="100" /></kbd> |  |
+| settings_safe_empty | Settings (No Safe Loaded) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786900-8f9a1580-9500-11ea-88c3-e6a1dba33f70.png" height="100" /></kbd> |  |
+| settings_safe | Settings | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813582-eebf5080-9527-11ea-83fd-8cb3e233b74b.png" height="100" /></kbd> |  |
+| settings_safe_edit_name | Edit_Safe_Name | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813574-ed8e2380-9527-11ea-862c-6839ece3fed3.png" height="100" /></kbd> |  |
+| settings_safe_advanced | Settings (Advanced) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813575-ed8e2380-9527-11ea-9caf-1079957fad5c.png" height="100" /></kbd> |  |
+| camera | Camera | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813410-b6b80d80-9527-11ea-85f3-903c444e8744.png" height="100" /></kbd> |  |
+| safe_receive | Receive | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813416-b881d100-9527-11ea-990d-15508012d2c9.png" height="100" /></kbd> |  |
+| safe_switch | Switch Safes (3 Safes) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813419-b9b2fe00-9527-11ea-99d7-e247a381f442.png" height="100" /></kbd> |  |
