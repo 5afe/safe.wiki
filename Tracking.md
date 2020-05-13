@@ -24,4 +24,4 @@ _[Docs](https://firebase.google.com/docs/analytics/user-properties)_
 ## Screen view tracking
 
 - [screen tracking](https://firebase.google.com/docs/analytics/screenviews) is enabled
-- Please set the screen name manually: [[Overview screen tracking|Overview-screen-tracking]]
+- Please set the screen name [manually](https://firebase.google.com/docs/analytics/screenviews#manually_track_screens): [[Overview screen tracking|Overview-screen-tracking]]
