@@ -28,3 +28,7 @@ Used in cases where horizontal screen real estate is limited and the complete am
 - k, M, B, T should be localized.
 
 This format has been discussed on a [Github issue](https://github.com/gnosis/safe/issues/62#issuecomment-455240793)
+
+## Fiat numbers
+
+The same rules from above apply to fiat numbers as well. 
