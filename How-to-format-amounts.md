@@ -31,4 +31,4 @@ This format has been discussed on a [Github issue](https://github.com/gnosis/saf
 
 ## Fiat numbers
 
-The same rules from above apply to fiat numbers as well. 
+The same rules from above apply to fiat numbers as well. Make sure to used the right amount of numbers after the decimal separator, maximum, respective to the respective fiat currency (i.e. maximum 2 for USD).
