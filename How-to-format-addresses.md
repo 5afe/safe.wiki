@@ -1,17 +1,8 @@
 This doc specifies the different types of formatting addresses inside the Safe apps.
 
-
-## Full address
-
-Used when the entire amount address should be displayed. 
-
-- No truncation, always show all characters.
-- Example: `0x3257bde8cf067ae6f1ddc0e4b140fe02e3c5e44f`
-
-
 ## Full checksummed address
 
-Like full address but checksummed.
+Addresses should always be checksummed.
 
 - No truncation, always show all characters.
 - Address is checksummed.
@@ -24,3 +15,4 @@ Used in cases where horizontal screen real estate is limited and the complete ad
 
 - Take first 4 and last 4 digits only.
 - Example: `0x32...5e44f`
+- Potential uppercasing due to checksum is respected
