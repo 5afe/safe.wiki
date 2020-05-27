@@ -17,3 +17,6 @@
 - [[Assets vs. coins vs. tokens|Assets-vs.-coins-vs.-tokens]]
 - [[Network requests and no internet connection|Network-requests-and-no-internet-connection]]
 - [[Tracking|Tracking]]
+
+## Misc
+- [[How to easily set up an ENS name and reverse lookup for a Safe on Rinkeby|How-to--ENS-reverse-Rinkeby]]
