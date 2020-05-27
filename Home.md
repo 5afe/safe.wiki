@@ -19,4 +19,4 @@
 - [[Tracking|Tracking]]
 
 ## Misc
-- [[How to easily set up an ENS name and reverse lookup for a Safe on Rinkeby|How-to--ENS-reverse-Rinkeby]]
+- [[How to easily set up an ENS name and reverse lookup for a Safe on Rinkeby|How-to-easily-set-up-an-ENS-name-and-reverse-lookup-for-a-Safe-on-Rinkeby]]
