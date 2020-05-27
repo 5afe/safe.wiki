@@ -1,6 +1,6 @@
 | screen_name | Zeplin name | Sample screenshot | Comment |
 | ----------- | ----------- | ----------------- | ------- |
-| launch | Splash_Screen <br /> Launch | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786891-8c9f2500-9500-11ea-8900-382cbcf7504c.png" height="100" /></kbd><kbd><img src="https://user-images.githubusercontent.com/1380529/81786885-8ad56180-9500-11ea-8352-0eb61a9764b9.png" height="100" /></kbd> |  |
+| launch | Splash_Screen <br /> Launch | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786891-8c9f2500-9500-11ea-8900-382cbcf7504c.png" height="100" /></kbd> <kbd><img src="https://user-images.githubusercontent.com/1380529/81786885-8ad56180-9500-11ea-8352-0eb61a9764b9.png" height="100" /></kbd> |  |
 | launch_terms | Onboarding_Terms | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786894-8dd05200-9500-11ea-9efe-edcf763a983d.png" height="100" /></kbd> |  |
 | assets_no_safe | Balances_Empty | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786896-8e68e880-9500-11ea-9987-f4c093b6e56c.png" height="100" /></kbd> |  |
 | assets_coins | Balances | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813435-bb7cc180-9527-11ea-94a9-717c91b29725.png" height="100" /></kbd> |  |
