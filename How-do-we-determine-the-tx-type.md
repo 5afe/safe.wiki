@@ -1,7 +1,8 @@
 The transaction service returns a list of transactions with certain attributes. How do we determine what kind of tx a certain transaction is? Here is a list of types we need to distinguish between
 
-# History
-## Transfers
+# 1. History
+## 1.1. Transfers
+
 |Type| From   ->| To | in/out | Currency |
 |:-|:---------|:---|:----|:---------|
 |1| Safe | Safe | in/out |ETH |
@@ -16,8 +17,7 @@ The transaction service returns a list of transactions with certain attributes. 
 |8| EOA | Safe | in |ERC712 |
 |9| Safe | EOA | out |ERC712 |
 
-
-## Settings Change
+## 1.2. Settings Change
 
 | Type | Settings change | 
 |:---|:----|
@@ -26,13 +26,13 @@ The transaction service returns a list of transactions with certain attributes. 
 | 3 | Replace owner| 
 | 4 | Change Mastercopy| 
 
-## Custom transactions
+## 1.3. Custom transactions
 | Type | Type Name | 
 |:---|:----|
 | 1 | Custom transaction|
  
-# Queeud
-## Transfers
+# 2. Queeud
+## 2.1. Transfers
 
 |Type| From   ->| To | in/out | Currency |
 |:-|:---------|:---|:----|:---------|
@@ -48,7 +48,7 @@ The transaction service returns a list of transactions with certain attributes. 
 |8| EOA | Safe | in |ERC712 |
 |9| Safe | EOA | out |ERC712 |
 
-## Settings Change
+## 2.2. Settings Change
 
 | Type | Settings change | 
 |:---|:----|
@@ -57,7 +57,7 @@ The transaction service returns a list of transactions with certain attributes. 
 | 3 | Replace owner| 
 | 4 | Change Mastercopy| 
 
-## Custom transactions
+## 2.3. Custom transactions
 | Type | Type Name | 
 |:---|:----|
 | 1 | Custom transaction|
