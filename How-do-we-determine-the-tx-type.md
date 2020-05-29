@@ -76,8 +76,11 @@ I numbered them from 1.1.1 "Historic Safe to Safe ETH Transfer" to 2.3.1 which i
 Regarding:
 ### 1.1.1 Historic Safe to Safe ETH transfer
 (Please add instructions on how to detect this type of transfer here)
+
 ### 1.1.2 Historic EOA to Safe ETH transfer
-(Please add instructions on how to detect this type of transfer here)
+- `data` must be empty
+- `to` field needs to be the current safe address
+  
 ### 1.1.3 Historic Safe to EOA ETH transfer
 (Please add instructions on how to detect this type of transfer here)
 [...]
