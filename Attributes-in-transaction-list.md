@@ -2,31 +2,31 @@
 
 ## History 
 - Transfer
- - incoming/outgoing
- - other address
- - Value
- - Currency (ETH/Tokenname)
- - Date
- - Status (Success, Cancelled and Failed)
+  - incoming/outgoing
+  - other address
+  - Value
+  - Currency (ETH/Tokenname)
+  - Date
+  - Status (Success, Cancelled and Failed)
 - Change Setting
- - Change type (Add owner, remove owner and replace owner)
- - Date
- - Status (Success, Cancelled and Failed)
+  - Change type (Add owner, remove owner and replace owner)
+  - Date
+  - Status (Success, Cancelled and Failed)
 - Change Mastercopy 
- - Version
- - New address
- - Date
- - Status (Success, Cancelled and Failed)
+  - Version
+  - New address
+  - Date
+  - Status (Success, Cancelled and Failed)
 - Custom Transaction 
- - Other address
- - Value 
- - Currency (ETH/Tokenname) 
- - Date
- - Size  (in bytes)
- - Status (Success, Cancelled and Failed)
+  - Other address
+  - Value 
+  - Currency (ETH/Tokenname) 
+  - Date
+  - Size  (in bytes)
+  - Status (Success, Cancelled and Failed)
 
 ## Queued (Same as History but additionally):
 - Transfer / Change Setting / Change mastercopy / Custom Transaction
- - Nonce
- - X confirmations of Y
- - Status (awaiting confirmations, awaiting execution, Pending)
+  - Nonce
+  - X confirmations of Y
+  - Status (awaiting confirmations, awaiting execution, Pending)
