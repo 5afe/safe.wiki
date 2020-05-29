@@ -1,4 +1,6 @@
-The transaction service returns a list of transactions with certain attributes. How do we determine what kind of tx a certain transaction is? Here is a list of types we need to distinguish between
+The transaction service returns a list of transactions with certain attributes. How do we determine what kind of tx a certain transaction is? Here is a list of types we need to distinguish between. 
+
+I numbered them from 1.1.1 "Historic Safe to Safe ETH Transfer" to 2.3.1 which is a "Queued Custom Transaction". 
 
 # 1. History
 ## 1.1. Transfers
@@ -32,6 +34,9 @@ The transaction service returns a list of transactions with certain attributes. 
 | 1 | Custom transaction|
  
 # 2. Queeud
+
+## 2.0. For any queued transaction we need to detect number of confirmation & rejections
+
 ## 2.1. Transfers
 
 |Type| From   ->| To | in/out | Currency |
@@ -64,3 +69,15 @@ The transaction service returns a list of transactions with certain attributes. 
 
 # Special cases
 - What do we do with a otherwise simple transfer that contains a data section? Is this always a custom transaction?
+
+# Solution
+**Please fill in the blanks below If two types are very simila to detect, feel free to merge them here** 
+
+Regarding:
+### 1.1.1 Historic Safe to Safe ETH transfer
+(Please add instructions on how to detect this type of transfer here)
+### 1.1.2 Historic EOA to Safe ETH transfer
+(Please add instructions on how to detect this type of transfer here)
+### 1.1.3 Historic Safe to EOA ETH transfer
+(Please add instructions on how to detect this type of transfer here)
+[...]
