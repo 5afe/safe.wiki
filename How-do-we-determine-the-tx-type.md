@@ -77,7 +77,7 @@ We also need instructions on how to extract the values we need to display (accor
 - What do we do with a otherwise simple transfer that contains a data section? Is this always a custom transaction?
 
 # Solution
-**Please fill in the blanks below If two types are very simila to detect, feel free to merge them here** 
+**Please fill in the blanks below If two types are very similar to detect, feel free to merge them here** 
 
 Regarding:
 ### 1.1.1 Historic Safe to Safe ETH transfer
