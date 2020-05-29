@@ -17,7 +17,8 @@ The transaction service returns a list of transactions with certain attributes. 
 
 ## Settings Change
 ### Add owner / Remove Owner / Replace Owner
-
+tbc
 ### Change Mastercopy
-
+tbc
 ## Custom transactions
+tbc
