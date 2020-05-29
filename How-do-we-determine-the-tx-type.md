@@ -37,7 +37,7 @@ We also need instructions on how to extract the values we need to display (accor
 |:---|:----|
 | 1 | Custom transaction|
  
-# 2. Queeud
+# 2. Queued
 
 ## 2.0. For any queued transaction we need to detect number of confirmation & rejections
 
