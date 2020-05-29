@@ -62,7 +62,9 @@ I numbered them from 1.1.1 "Historic Safe to Safe ETH Transfer" to 2.3.1 which i
 | 1 | Add owner| 
 | 2 | Remove owner| 
 | 3 | Replace owner| 
-| 4 | Change Mastercopy| 
+| 4 | Change Threshold| 
+| 5 | Change Mastercopy| 
+| 6 | Change Fallback Manager (Safes with version > 1.1.0)| 
 
 ## 2.3. Custom transactions
 | Type | Type Name | 
