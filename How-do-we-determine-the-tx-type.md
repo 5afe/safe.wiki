@@ -2,6 +2,8 @@ The transaction service returns a list of transactions with certain attributes. 
 
 I numbered them from 1.1.1 "Historic Safe to Safe ETH Transfer" to 2.3.1 which is a "Queued Custom Transaction". 
 
+We also need instructions on how to extract the values we need to display (according to [[Attributes in transaction list|Attributes-in-transaction-list]])
+
 # 1. History
 ## 1.1. Transfers
 
