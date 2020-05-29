@@ -1,9 +1,10 @@
- What data do we need to display in the tx list?
+What data do we need to display in the tx list?
+See https://zpl.io/aNQGYve for the design.
 
 ## History 
 - Transfer
-  - incoming/outgoing
-  - other address
+  - Incoming/Outgoing
+  - Other address
   - Value
   - Currency (ETH/Tokenname)
   - Date
@@ -22,7 +23,7 @@
   - Value 
   - Currency (ETH/Tokenname) 
   - Date
-  - Size  (in bytes)
+  - Size (in bytes)
   - Status (Success, Cancelled and Failed)
 
 ## Queued (Same as History but additionally):
