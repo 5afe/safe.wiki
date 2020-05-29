@@ -17,9 +17,9 @@ We also need instructions on how to extract the values we need to display (accor
 |5| EOA | Safe | in |ERC20 |
 |6| Safe | EOA | out |ERC20 |
 |||||
-|7| Safe | Safe | in/out |ERC712 |
-|8| EOA | Safe | in |ERC712 |
-|9| Safe | EOA | out |ERC712 |
+|7| Safe | Safe | in/out |ERC721 |
+|8| EOA | Safe | in |ERC721 |
+|9| Safe | EOA | out |ERC721 |
 
 ## 1.2. Settings Change
 
@@ -53,9 +53,9 @@ We also need instructions on how to extract the values we need to display (accor
 |5| EOA | Safe | in |ERC20 |
 |6| Safe | EOA | out |ERC20 |
 |||||
-|7| Safe | Safe | in/out |ERC712 |
-|8| EOA | Safe | in |ERC712 |
-|9| Safe | EOA | out |ERC712 |
+|7| Safe | Safe | in/out |ERC721 |
+|8| EOA | Safe | in |ERC721 |
+|9| Safe | EOA | out |ERC721 |
 
 ## 2.2. Settings Change
 
