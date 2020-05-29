@@ -18,15 +18,22 @@ The transaction service returns a list of transactions with certain attributes. 
 
 
 ## Settings Change
-### Add owner / Remove Owner / Replace Owner
-tbc
-### Change Mastercopy
-tbc
-## Custom transactions
-tbc
 
+| Type | Settings change | 
+|:---|:----|
+| 1 | Add owner| 
+| 2 | Remove owner| 
+| 3 | Replace owner| 
+| 4 | Change Mastercopy| 
+
+## Custom transactions
+| Type | Type Name | 
+|:---|:----|
+| 1 | Custom transaction|
+ 
 # Queeud
 ## Transfers
+
 |Type| From   ->| To | in/out | Currency |
 |:-|:---------|:---|:----|:---------|
 |1| Safe | Safe | in/out |ETH |
@@ -40,3 +47,20 @@ tbc
 |7| Safe | Safe | in/out |ERC712 |
 |8| EOA | Safe | in |ERC712 |
 |9| Safe | EOA | out |ERC712 |
+
+## Settings Change
+
+| Type | Settings change | 
+|:---|:----|
+| 1 | Add owner| 
+| 2 | Remove owner| 
+| 3 | Replace owner| 
+| 4 | Change Mastercopy| 
+
+## Custom transactions
+| Type | Type Name | 
+|:---|:----|
+| 1 | Custom transaction|
+
+# Special cases
+- What do we do with a otherwise simple transfer that contains a data section? Is this always a custom transaction?
