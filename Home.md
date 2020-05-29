@@ -18,6 +18,7 @@
 - [[Network requests and no internet connection|Network-requests-and-no-internet-connection]]
 - [[Tracking|Tracking]]
 - [[Attributes in transaction list|Attributes-in-transaction-list]]
+- [[How do we determine the tx type|How-do-we-determine-the-tx-type]]
 
 ## Misc
 - [[How to easily set up an ENS name and reverse lookup for a Safe on Rinkeby|How-to-easily-set-up-an-ENS-name-and-reverse-lookup-for-a-Safe-on-Rinkeby]]
