@@ -43,6 +43,8 @@ A queued transaction is one such that its `nonce` is greater than that of the sa
 
 ## 2.0. For any queued transaction we need to detect number of confirmation & rejections
 
+Note: the list of `transfers` is only available in history transactions. There needs to be different heuristic to determine if a queued transaction corresponds to a transfer.
+
 ## 2.1. Transfers
 
 |Type| From   ->| To | in/out | Currency |
