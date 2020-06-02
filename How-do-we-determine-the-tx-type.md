@@ -39,6 +39,8 @@ We also need instructions on how to extract the values we need to display (accor
  
 # 2. Queued
 
+A queued transaction is one such that its `nonce` is greater than that of the safe it corresponds to. As opposed to history transactions, which have a `nonce` smaller of that of the safe to which they correspond.
+
 ## 2.0. For any queued transaction we need to detect number of confirmation & rejections
 
 ## 2.1. Transfers
