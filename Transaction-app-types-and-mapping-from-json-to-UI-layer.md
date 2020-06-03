@@ -54,3 +54,15 @@
 
 5. Pagination
     No dodgy business
+
+Backend Assumptions:
+
+transfers - logical transfers inferred from the transaction
+            ETHER_TRANSFER
+                ETH is transferred (data = null)
+            ERC20_TRANSFER
+                some token
+            ERC721_TRANSFER
+                some other token
+            UNKNOWN
+                might be a sh*t token
