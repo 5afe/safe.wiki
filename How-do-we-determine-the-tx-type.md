@@ -86,8 +86,8 @@ Note: the list of `transfers` is only available in history transactions. There n
 Regarding:
 
 ## 1.1. Transfers
-- `tyType` == `MULTISIG_TRANSACTION` -> outgoing transfer
-- `tyType` == `ETHEREUM_TRANSACTION` -> incoming transfer
+- `txType` == `MULTISIG_TRANSACTION` -> If it is a transfer, then it is outgoing
+- `txType` == `ETHEREUM_TRANSACTION` -> incoming transfer
 
 ### 1.1.1 Historic Safe to Safe ETH transfer
 - `transfers[0].type` == `ETHER_TRANSFER` 
@@ -102,3 +102,8 @@ Regarding:
 ### 1.1.3 Historic Safe to EOA ETH transfer
 - `transfers[0].type` == `ETHER_TRANSFER` 
 - [...]
+
+## 2.2. Settings Change
+- `to` == safe address 
+- `safe` == safe address
+[...]
