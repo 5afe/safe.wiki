@@ -90,12 +90,15 @@ Regarding:
 - `tyType` == `ETHEREUM_TRANSACTION` -> incoming transfer
 
 ### 1.1.1 Historic Safe to Safe ETH transfer
-(Please add instructions on how to detect this type of transfer here)
+- `transfers[0].type` == `ETHER_TRANSFER` 
+- [...]
 
 ### 1.1.2 Historic EOA to Safe ETH transfer
+- `transfers[0].type` == `ETHER_TRANSFER` 
 - `data` must be empty
 - `to` field needs to be the current safe address
+- [...]
   
 ### 1.1.3 Historic Safe to EOA ETH transfer
-(Please add instructions on how to detect this type of transfer here)
-[...]
+- `transfers[0].type` == `ETHER_TRANSFER` 
+- [...]
