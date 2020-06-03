@@ -80,30 +80,4 @@ Note: the list of `transfers` is only available in history transactions. There n
 # Special cases
 - What do we do with a otherwise simple transfer that contains a data section? Is this always a custom transaction?
 
-# Solution
-**Please fill in the blanks below If two types are very similar to detect, feel free to merge them here** 
-
-Regarding:
-
-## 1.1. Transfers
-- `txType` == `MULTISIG_TRANSACTION` -> If it is a transfer, then it is outgoing
-- `txType` == `ETHEREUM_TRANSACTION` -> incoming transfer
-
-### 1.1.1 Historic Safe to Safe ETH transfer
-- `transfers[0].type` == `ETHER_TRANSFER` 
-- [...]
-
-### 1.1.2 Historic EOA to Safe ETH transfer
-- `transfers[0].type` == `ETHER_TRANSFER` 
-- `data` must be empty
-- `to` field needs to be the current safe address
-- [...]
-  
-### 1.1.3 Historic Safe to EOA ETH transfer
-- `transfers[0].type` == `ETHER_TRANSFER` 
-- [...]
-
-## 2.2. Settings Change
-- `to` == safe address 
-- `safe` == safe address
-[...]
+See: [[Transaction app types and mapping from json to UI layer|Transaction-app-types-and-mapping-from-json-to-UI-layer]]
