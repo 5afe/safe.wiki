@@ -86,8 +86,8 @@ Note: the list of `transfers` is only available in history transactions. There n
 Regarding:
 
 ## 1.1. Transfers
-- `tyType` `MULTISIG_TRANSACTION` -> outgoing transfer
-- `tyType` `ETHEREUM_TRANSACTION` -> incoming transfer
+- `tyType` == `MULTISIG_TRANSACTION` -> outgoing transfer
+- `tyType` == `ETHEREUM_TRANSACTION` -> incoming transfer
 
 ### 1.1.1 Historic Safe to Safe ETH transfer
 (Please add instructions on how to detect this type of transfer here)
