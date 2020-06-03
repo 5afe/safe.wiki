@@ -20,6 +20,6 @@
 - Safe tx was mined but failed.
 
 ## Canceled
-- Safe tx wasn't executed but the current Safe nonce is greater or equal to the nonce of this tx.
+- Safe tx wasn't executed but the current Safe nonce is strictly greater than the nonce of this tx.
 - That means there is a successful or failed Safe tx that has the same nonce.
 
