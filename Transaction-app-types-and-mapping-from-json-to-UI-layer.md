@@ -32,7 +32,7 @@
     * Custom
         - n/a
 
-4. Status calculation (precondition: Safe info needs to be available):
+4. Status calculation (precondition: Safe info needs to be available. Should be fetched on the first page of transaction data and re-triggered on user refresh):
     * queued = status is one of {pending, waitingForConfirmation, waitingFroExecution}
             sorted by nonce ascending, creation date descending
                 NOTE: since these are outgoing transactions, they must have nonce.
