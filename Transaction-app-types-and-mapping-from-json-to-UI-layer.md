@@ -24,7 +24,7 @@
         - transfer direction: `if(Transfer.recipient == currentSafe) Incoming else Outgoing`
 
     * SettingsChange
-        - `methodName = SettingsChange.dataDecoded.method`, define human readable assets for each method in `settingMethodNames = ["setFallbackHandler", "addOwnerWithThreshold", "removeOwner", "swapOwner", "changeThreshold", "changeMasterCopy"]`
+        - `methodName = SettingsChange.dataDecoded.method`, define human readable assets for each method in `settingMethodNames = ["setFallbackHandler", "addOwnerWithThreshold", "removeOwner", "swapOwner", "changeThreshold", "changeMasterCopy", "enableModule", "disableModule"]`
 
     * ChangeMasterCopy (specification of SettingsChange)
         - `SettingsChange.dataDecoded.method == "changeMasterCopy"`, get version name string from hardcoded asset (SettingsChange.dataDecoded.params[0].value)
