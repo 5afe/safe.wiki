@@ -23,3 +23,4 @@
 
 ## Misc
 - [[How to easily set up an ENS name and reverse lookup for a Safe on Rinkeby|How-to-easily-set-up-an-ENS-name-and-reverse-lookup-for-a-Safe-on-Rinkeby]]
+- [[How to get a failing Safe txs on Rinkeby|How-to-get-a-failing-Safe-txs-on-Rinkeby]]
