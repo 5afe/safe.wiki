@@ -99,3 +99,36 @@ Meeting outside of sprint cycle: Gnosis Safe Team weekly every Tuesday.
 
 - Team meeting with the entire Gnosis Safe team :bowling:
 - Independent of the sprint activities
+
+
+## Tickets and agile board
+
+- We are using a [Zenhub agile board](https://app.zenhub.com/workspaces/gnosis-safe-5c1b98250e13551e8aae81eb/board?filterLogic=any&repos=156711728).
+
+### Epics
+
+- Epics for features reside in https://github.com/gnosis/safe/.
+- Epics describe product features to be implemented.
+- Epics are generally created by the product manager.
+- Epics are refined by the product manager together with the rest of the team.
+- Epics in the `Product backlog` column are not prioritized and work in progress.
+- Epics in the `Specs to review` column are sorted by priority and ready for feedback and development.
+- Epic labels
+  -  `Android/iOS 🏗`: Epic is in to do or implementation is in progress on Android/iOS - **added by product manager**
+  -  `Android/iOS ready for QA 🙏`: Epic is marked as ready for QA by devs on Android/iOS  - **added by dev team**
+  -  `Android/iOS ✅`: Marked as done by QA on Android - **added by QA**
+- Epic is closed when it is done on both platforms - **moved/closed by product manager**
+
+
+### Technical tasks
+
+- Client repos: https://github.com/gnosis/safe-android/ & https://github.com/gnosis/safe-ios/
+- Dev teams splits up epics into technical tasks that get estimated.
+- Client tasks are connected to the epic.
+- After implementation, devs move tickets to `Ready for QA`
+- QA either closes the ticket when happy, otherwise ticket gets reopened and moved to `Dev backlog`
+
+### Bugs
+
+- Bugs are created on the respective client repo.
+- When a ticket is part of the current sprint, it is re-opened. When it was part of a past sprint, a bug ticket is created instead.
