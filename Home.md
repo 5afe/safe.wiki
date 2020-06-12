@@ -24,3 +24,4 @@
 ## Misc
 - [[How to easily set up an ENS name and reverse lookup for a Safe on Rinkeby|How-to-easily-set-up-an-ENS-name-and-reverse-lookup-for-a-Safe-on-Rinkeby]]
 - [[How to get a failing Safe transaction on Rinkeby|How-to-get-a-failing-Safe-transaction-on-Rinkeby]]
+- [Overview of different app versions](https://sites.google.com/gnosis.pm/safe/multisig-app)
