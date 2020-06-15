@@ -23,5 +23,6 @@ _[Docs](https://firebase.google.com/docs/analytics/user-properties)_
 
 ## Screen view tracking
 
-- [screen tracking](https://firebase.google.com/docs/analytics/screenviews) is enabled
-- Please set the screen name [manually](https://firebase.google.com/docs/analytics/screenviews#manually_track_screens): [[Overview screen tracking|Overview-screen-tracking]]
+- Every screen should be tracked as separate event.
+- We cannot use the Firebase native [screen tracking](https://firebase.google.com/docs/analytics/screenviews) since that's not working for us on iOS with SwiftUI. There is an [issue on Github](https://github.com/firebase/firebase-ios-sdk/issues/4838) for this.
+- The screen name is set as event name with a `screen_` prefix. [[Overview screen tracking|Overview-screen-tracking]]
