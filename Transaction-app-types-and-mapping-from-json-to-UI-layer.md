@@ -140,23 +140,22 @@ The `tx.to` is recipient, the `tx.data` is the data sent along with the transact
 ### Status calculation 
 
 precondition: Safe info needs to be available. Should be fetched on the first page of transaction data and re-triggered on user refresh:
-    * queued = status is one of {pending, waitingForConfirmation, waitingFroExecution}
-            sorted by nonce ascending, creation date descending
-                NOTE: since these are outgoing transactions, they must have nonce.
-        - Pending: Submitted from device, therefore not supported yet
-        - WaitingForConfirmation
-            - condition: `transactionDto.isExecuted != true && transactionDto.nonce >= safe.nonce && transactionDto.confirmations.size < safe.threshold`
-        - WaitingForExecution  
-            - condition: `transactionDto.isExecuted != true && transactionDto.nonce >= safe.nonce && transactionDto.confirmations.size >= safe.threshold` 
 
-    * history = status is one of {success, failed, cancelled}
+* queued = status is one of {pending, waitingForConfirmation, waitingFroExecution} sorted by nonce ascending, creation date descending. NOTE: since these are outgoing transactions, they must have nonce.
+> - Pending: Submitted from device, therefore not supported yet
+> - WaitingForConfirmation
+>> - condition: `transactionDto.isExecuted != true && transactionDto.nonce >= safe.nonce && transactionDto.confirmations.size < safe.threshold`
+> - WaitingForExecution  
+>> - condition: `transactionDto.isExecuted != true && transactionDto.nonce >= safe.nonce && transactionDto.confirmations.size >= safe.threshold` 
+
+* history = status is one of {success, failed, cancelled}
             sorted by execution date (if null, then created date), descending
-        - Success
-            - condition: `transactionDto.isExecuted == true && transactionDto.isSuccessful == true`
-        - Failed
-            - condition: `transactionDto.isExecuted == true && transactionDto.isSuccessful != true`
-        - Cancelled
-            - condition: `transactionDto.isExecuted != true && transactionDto.nonce < safe.nonce`
+> - Success
+>> - condition: `transactionDto.isExecuted == true && transactionDto.isSuccessful == true`
+> - Failed
+>> - condition: `transactionDto.isExecuted == true && transactionDto.isSuccessful != true`
+> - Cancelled
+>> - condition: `transactionDto.isExecuted != true && transactionDto.nonce < safe.nonce`
 
 
 5. Pagination
