@@ -9,7 +9,7 @@
 _[Docs](https://firebase.google.com/docs/analytics/user-properties)_
 
 #### `num_safes`
-- Integer
+- Integer (Tracked as String though since Firebase only allows Strings for user properties.)
 - Should be the number of Safes that the user has added on their device.
 - Number is 0 after fresh install
 - Number is increased when adding a Safe to the device
