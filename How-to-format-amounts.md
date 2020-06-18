@@ -25,7 +25,7 @@ Used in cases where horizontal screen real estate is limited and the complete am
 - Then `1.001T` until `999.999T`
 - Then just `> 1000T`
 - Thousands and decimal separators are used according to user's locale.
-- k, M, B, T should be localized.
+- M, B, T should be localized.
 
 This format has been discussed on a [Github issue](https://github.com/gnosis/safe/issues/62#issuecomment-455240793)
 
