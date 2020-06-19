@@ -26,6 +26,7 @@ Used in cases where horizontal screen real estate is limited and the complete am
 - Then just `> 1000T`
 - Thousands and decimal separators are used according to user's locale.
 - M, B, T should be localized.
+- (Edit June 19) For amounts smaller then 0.00001, display `< 0.00001` (Otherwise it would show as `0.00000` which is weird since the balance is actually >0.
 
 This format has been discussed on a [Github issue](https://github.com/gnosis/safe/issues/62#issuecomment-455240793)
 
