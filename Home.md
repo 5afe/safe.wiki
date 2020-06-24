@@ -23,6 +23,6 @@
 
 ## Misc
 - [[How to easily set up an ENS name and reverse lookup for a Safe on Rinkeby|How-to-easily-set-up-an-ENS-name-and-reverse-lookup-for-a-Safe-on-Rinkeby]]
-- [[How to easily set up an ENS name and reverse lookup for a Safe on Rinkeby|How-to-make-ERC20-%22transferFrom%22-transaction-incoming-to-the-Safe%3F]]
+- [[How to make ERC20 "transferFrom" transaction incoming to the Safe?|How-to-make-ERC20-"transferFrom"-transaction-incoming-to-the-Safe?]]
 - [[How to get a failing Safe transaction on Rinkeby|How-to-get-a-failing-Safe-transaction-on-Rinkeby]]
 - [Overview of different app versions](https://sites.google.com/gnosis.pm/safe/multisig-app)
