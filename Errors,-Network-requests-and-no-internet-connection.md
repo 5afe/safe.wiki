@@ -29,8 +29,6 @@ We fetch different data from our backend and the blockchain. We should ensure th
   - Just the balances (Since the app startes on the `Assets -> Coins` screen.
 - App comes from background to foreground
   - Reload whatever screen was open
-- Network becomes available
-  - Reload whatever screen was open
 - Received push notification
   - tbd
 - Manual refresh by user
