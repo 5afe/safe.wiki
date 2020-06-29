@@ -6,6 +6,7 @@ We fetch different data from our backend and the blockchain. We should ensure th
 - When do we expect clients to make network requests?
 - What happens when there is no response or no internet connection?
 - How real time should we update information?
+- How do we display errors
 
 ## Where do we do network requests?
 - Assets
@@ -49,9 +50,18 @@ Only reload data per screen
 - Manual refresh cancels other reloads that might be pending for the same resource
 - There should be visual feedback when refreshed via pull to refresh (e.g. loading spinner)
 
-## Users should see when there is no Internet connection or some info cannot be loaded 
-- There should be a sticky info on top of the tab bar with an info, similar to how Coinbase does it.
-- It should disappear only when data can be loaded.
+## How do we display errors?
+
+#### Text input
+
+If there is a text input - then errors are in the error label on/near the text input fields.
+
+#### In lists / in settings
+
+- Error during initial loading  -> "No data" screen + timed snackbar message
+- Error during pull to refresh -> same data stays, + timed snackbar message
+- Error during other network request -> keep screen state + timed snackbar message
+- "no internet connection" counts as error - It is show upon the "data reload event" or upon "user action", i.e. not upon "network availability" events
 
 ## App does not “remember”, i.e. data is always loaded ad-hoc when needed.
 - Always only reload data when accessing a specific screen
@@ -64,3 +74,6 @@ Only reload data per screen
 We used the following 2 working docs during the discussion:
 - https://docs.google.com/document/d/12bRFzVZKcr4thB10VpHQUTjDk_ftNCV-aofAvn0P5v0/edit#
 - https://docs.google.com/document/d/17xl9l7JLbPIjH8Wgz_z9--ulcRV4hhYcgcrkAJ4J9LY/edit#
+
+There was another discussion during backlog refinement
+- https://docs.google.com/document/d/16qo7lJALh3qmSH7E35pNfikt309uu3JR6HSrewIwzNw/edit
