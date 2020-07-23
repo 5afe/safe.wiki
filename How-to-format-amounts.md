@@ -22,9 +22,8 @@ Used in cases where horizontal screen real estate is limited and the complete am
 - From `10,000,000` No Decimals until `99,999,999`
 - Then Use `10.001M` until `999.999M`
 - Then `1.001B` until `999.999B`
-- Then `1.001T` until `999.999T`
-- Then `1000T`
-- Then just `> 1000T`
+- Then `1.001T` until `999T`
+- Then just `> 999T`
 - Thousands and decimal separators are used according to user's locale.
 - M, B, T should be localized.
 - (Edit June 19) For amounts smaller then 0.00001, display `< 0.00001` (Otherwise it would show as `0.00000` which is weird since the balance is actually >0.
