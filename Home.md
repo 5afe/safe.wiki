@@ -21,6 +21,7 @@
 - [[How do we determine the tx type|How-do-we-determine-the-tx-type]]
 - [[Transaction app types and mapping from json to UI layer]]
 - [[Bug priorities|Bug-priorities]]
+- [[Support rotation|Support-rotation]]
 
 ## Misc
 - [[How to easily set up an ENS name and reverse lookup for a Safe on Rinkeby|How-to-easily-set-up-an-ENS-name-and-reverse-lookup-for-a-Safe-on-Rinkeby]]
