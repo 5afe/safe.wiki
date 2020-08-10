@@ -17,3 +17,5 @@ Email: safe@gnosis.pm
 If you are not available during your week or are on vacation, please get someone to do the on call for you.
 
 Support rotation is managed via the [Gnosis On call calendar](https://calendar.google.com/calendar/embed?src=gnosis.pm_3djr5n0cvt8f51b0ql747p3q04%40group.calendar.google.com&ctz=Europe%2FBerlin).
+
+There is a support [FAQ doc](https://docs.google.com/document/d/1QgXkg4oChMV0qmmJCqtGgq5PhYisaEnnMgsXI9cV_8E/edit). Feel free to extend it.
