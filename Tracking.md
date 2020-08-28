@@ -9,6 +9,8 @@
 ## Custom user properties
 _[Docs](https://firebase.google.com/docs/analytics/user-properties)_
 
+User properties should be tracked with every single event.
+
 #### `num_safes`
 - Integer (Tracked as String though since Firebase only allows Strings for user properties.)
 - Should be the number of Safes that the user has added on their device.
