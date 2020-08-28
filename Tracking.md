@@ -3,6 +3,7 @@
 - [Firebase analytics](https://firebase.google.com/docs/analytics) is used.
 - Default [user properties](https://support.google.com/firebase/answer/6317486?hl=en) are tracked.
 - [Personalized advertising features are disabled](https://firebase.google.com/docs/analytics/configure-data-collection?platform=ios#disable_personalized_advertising_features)
+- [[How to check tracking events with BigQuery|How-to-check-tracking-events-with-BigQuery]]
 
 
 ## Custom user properties
