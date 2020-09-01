@@ -13,6 +13,8 @@
 | transactions | Transactions  <br />Transactions (Empty State) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813567-ebc46000-9527-11ea-9c1d-bd6340f76ec9.png" height="100" /></kbd> </kbd><kbd><img src="https://user-images.githubusercontent.com/1380529/81813941-642b2100-9528-11ea-8118-5e961571efe0.png" height="100" /></kbd>|  |
 | transactions_details | Transaction details (Outgoing, awaiting) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813570-ec5cf680-9527-11ea-8bba-4df4ac003d05.png" height="100" /></kbd> |  |
 | transactions_details_advanced | Advanced (Transaction details) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813572-ecf58d00-9527-11ea-9caf-e7cd77b8fbc4.png" height="100" /></kbd> |  |
+| transactions_details_action |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/91849530-86be8280-ec5c-11ea-9689-bab413a4366f.png" height="100" /></kbd> |  |
+| transactions_details_action_multisend |  | <kbd><img src="(https://user-images.githubusercontent.com/1380529/91849630-a0f86080-ec5c-11ea-88f5-0a2857585708.png" height="100" /></kbd> |  |
 | settings_app | App Settings (No Safe Loaded) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786901-9032ac00-9500-11ea-905c-1571282b599a.png" height="100" /></kbd> |  |
 | settings_app_advanced | App Settings (Advanced) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813576-ee26ba00-9527-11ea-8caa-e5172de477f6.png" height="100" /></kbd> |  |
 | settings_app_edit_fiat | Fiat Currency | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813577-ee26ba00-9527-11ea-95af-bc022d3bf0e5.png" height="100" /></kbd> |  |
