@@ -26,7 +26,8 @@ Used in cases where horizontal screen real estate is limited and the complete am
 - Then just `>999T`
 - Thousands and decimal separators are used according to user's locale.
 - M, B, T should be localized.
-- (Edit June 19) For amounts smaller then 0.00001, display `< 0.00001` (Otherwise it would show as `0.00000` which is weird since the balance is actually >0.
+- (Edit June 19) For amounts smaller then 0.00001, display `<0.00001` (Otherwise it would show as `0.00000` which is weird since the balance is actually >0.
+- (Edit September 8) When there is a +/- prefix to the amount (e.g. `+0.00001` or `-0.00001`) and the Eucledian distance of the amount is smaller than 0.00001, then use `< -0.00001`  and `< +0.00001` despite the fact that it's semantically not 100% correct as e.g. -0.0000005 is bigger, not smaller than -0.00001. (cf. discussion on [Slack](https://gnosisinc.slack.com/archives/C63LQTGNB/p1599482003203700))
 
 This format has been discussed on a [Github issue](https://github.com/gnosis/safe/issues/62#issuecomment-455240793)
 
