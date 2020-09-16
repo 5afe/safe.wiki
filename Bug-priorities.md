@@ -1,6 +1,8 @@
 All bugs should get a priority assigned.
 
-- **Critical:** Needs to be fixed for a beta release
-- **Major:** Needs to be fixed for a public release
-- **Minor:** Should be fixed soon after a public release
-- **Trivial:** No ETA, can be slipped in whenever a certain part of the code is touched / refactored
+### Mobile
+
+- **Critical:** Only for bugs in released apps, needs to be fixed asap and hotfix needs to be shipped.
+- **Major:** Needs to be fixed for immediate next public release.
+- **Minor:** Needs to be fixed within the next 1-3 public releases.
+- Anything else: Close bug ticket with a reason of why it's not worth fixing.
