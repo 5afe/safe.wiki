@@ -28,3 +28,6 @@
 - [[How to make ERC20 "transferFrom" transaction incoming to the Safe?|How-to-make-ERC20-"transferFrom"-transaction-incoming-to-the-Safe?]]
 - [[How to get a failing Safe transaction on Rinkeby|How-to-get-a-failing-Safe-transaction-on-Rinkeby]]
 - [Overview of different app versions](https://sites.google.com/gnosis.pm/safe/multisig-app)
+
+## Product design
+- [[Product design principles|Product-design-principles]]
