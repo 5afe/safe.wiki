@@ -11,8 +11,7 @@ Product design principles are guiding rules defining what is good product design
 
 Requirements & planning discussions, design feedback & reviews sessions, mainly when we have several versions of design and we want to choose.
 
-
-![principles](https://i.imgur.com/oAHClXB.png)
+![Product design principles](https://i.imgur.com/RVyVTOO.png)
 
 ## 1) Simplicity
 ### We favor simplicity over excessive details. We want the users to focus on what matters the most. We don't want to overwhelm the users with excessive content. We break complex functionality down into small easy steps. 
