@@ -21,10 +21,40 @@ Gnosis Safe dashboards on Dune are tagged with the label `Gnosis Safe`. There is
   - [EWC](https://analytics.google.com/analytics/web/#/report-home/a83220550w247836524p229984439)
   - [Volta](https://analytics.google.com/analytics/web/#/report-home/a83220550w247907871p230031360)
 - Default properties such as device types and operating system are tracked.
+  - e.g. Number of unique visitors daily/weekly/monthly or time spent on page
+- The landing page is tracked separate from the app:
+  - [Landing page](https://analytics.google.com/analytics/web/#/report-home/a83220550w230799977p217024170)
+  - [Landing page (Rinkeby)](https://analytics.google.com/analytics/web/#/report-home/a83220550w230830657p217110240)
+- Users have to accept the analytics cookie before they show up in the tracking. We don't track users that don't accept.
+
 
 ## Custom events
 
-tbc
+- Wallet connected
+  - `category: 'Wallets'`
+  - `action: 'Connect a wallet'`
+  - `label: <provider name>`
+- Safe created
+  - `category: 'User'`
+  - `action: 'Created a safe'`
+  - `value: <safe address>`
+- Navigation (`category: Safe Navigation`)
+  - Open Safe list via Sidebar (`action: Safe List Sidebar`)
+  - Open coins (`action: Coins`)
+  - Open collectibles (`action: Collectibles`)
+  - Open transactions (`action: Transactions`)
+  - Open address book (`action: AddressBook`)
+  - Open Safe apps (`action: Apps`)
+    - 'label: <Safe app name>
+  - Open settings (`action: Settings`)
+    - Details (`label: Details`)
+    - Owners (`label: Owners`)
+    - Advanced (`label: Advanced`)
+
+## Misc
+
+- Download counts of the desktop app can be found here: https://githubstats0.firebaseapp.com/
+- The [Safe transaction service](https://safe-transaction.gnosis.io/) has an endpoint (`/multisig-transactions/analytics/`) to provide data on the number of Safe app transactions based on the `origin` field.
 
 
 # Mobile (Off-chain)
