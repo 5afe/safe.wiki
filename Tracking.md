@@ -1,6 +1,41 @@
+# Contracts (On-chain)
+
+All Gnosis Safe contract state and interactions on-chain can be analyzed via [Dune analytics](https://explore.duneanalytics.com). This includes properties such as:
+- Number of Safes deployed
+- Safe version
+- Number of owners and threshold
+- Number of transactions made
+- Fund store
+- ...
+
+Gnosis Safe dashboards on Dune are tagged with the label `Gnosis Safe`. There is a [main dashboard](https://explore.duneanalytics.com/dashboard/gnosis-safe_2) and a [long list](https://explore.duneanalytics.com/dashboards?tags=Gnosis%20Safe) of dashboards for all kinds of purposes.
+
+# Web (Off-chain)
+
+## General
+
+- Google analytics is used for tracking.
+  - [Mainnet](https://analytics.google.com/analytics/web/#/report-home/a83220550w216048681p206493097)
+  - [Rinkeby](https://analytics.google.com/analytics/web/#/report-home/a83220550w216025621p206479581)
+  - [xDai](https://analytics.google.com/analytics/web/#/report-home/a83220550w247897881p230032492)
+  - [EWC](https://analytics.google.com/analytics/web/#/report-home/a83220550w247836524p229984439)
+  - [Volta](https://analytics.google.com/analytics/web/#/report-home/a83220550w247907871p230031360)
+- Default properties such as device types and operating system are tracked.
+
+## Custom events
+
+tbc
+
+
+# Mobile (Off-chain)
+
 ## General
 
 - [Firebase analytics](https://firebase.google.com/docs/analytics) is used.
+- Data is synced to Google analytics
+  - [Production Mainnet](https://analytics.google.com/analytics/web/#/p243403902/reports/home)
+  - [Production Rinkeby](https://analytics.google.com/analytics/web/#/p243409748/reports/home)
+  - [Staging](https://analytics.google.com/analytics/web/#/p243391456/reports/home)
 - Default [user properties](https://support.google.com/firebase/answer/6317486?hl=en) are tracked.
 - [Personalized advertising features are disabled](https://firebase.google.com/docs/analytics/configure-data-collection?platform=ios#disable_personalized_advertising_features)
 - [[How to check tracking events with BigQuery|How-to-check-tracking-events-with-BigQuery]]
@@ -31,3 +66,4 @@ User properties should be tracked with every single event.
 - The screen name is set as event name with a `screen_` prefix. [[Overview screen tracking|Overview-screen-tracking]]
 - There is a [limit of 500](https://support.google.com/firebase/answer/9237506?hl=en) unique event names on Firebase, afterwards they get dropped ([Error code 8](https://firebase.google.com/docs/analytics/errors))
 - There are some [reserved names](https://support.google.com/firebase/answer/6317485) we cannot use.
+
