@@ -45,7 +45,7 @@ Gnosis Safe dashboards on Dune are tagged with the label `Gnosis Safe`. There is
   - Open transactions (`action: Transactions`)
   - Open address book (`action: AddressBook`)
   - Open Safe apps (`action: Apps`)
-    - 'label: <Safe app name>
+    - `label: <Safe app name>`
   - Open settings (`action: Settings`)
     - Details (`label: Details`)
     - Owners (`label: Owners`)
