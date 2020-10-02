@@ -26,3 +26,5 @@
 | camera | Camera | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813410-b6b80d80-9527-11ea-85f3-903c444e8744.png" height="100" /></kbd> |  |
 | safe_receive | Receive | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813416-b881d100-9527-11ea-990d-15508012d2c9.png" height="100" /></kbd> |  |
 | safe_switch | Switch Safes (3 Safes) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813419-b9b2fe00-9527-11ea-99d7-e247a381f442.png" height="100" /></kbd> |  |
+| owner_enter_seed | Enter seed | <kbd><img src="https://user-images.githubusercontent.com/1380529/94897394-d24c9200-048f-11eb-97c2-fda8e52ad74a.png" height="100" /></kbd><kbd><img src="https://user-images.githubusercontent.com/1380529/94897401-d4165580-048f-11eb-974c-3468df2a195e.png" height="100" /></kbd> |  |
+| owner_select_account | Import owner - Select | <kbd><img src="https://user-images.githubusercontent.com/1380529/94897403-d4aeec00-048f-11eb-8af3-deb277d47e6b.png" height="100" /></kbd> |  |
