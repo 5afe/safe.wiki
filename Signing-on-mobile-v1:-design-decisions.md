@@ -49,9 +49,39 @@ Funnel: how many users achieve successful owner import (owner_enter_seed -> owne
 
 ### 1. Import owner key  
 
-![](https://imgur.com/a/UDnDXrf)  
+![](https://i.imgur.com/xKJSHrl.png)  
 
 ### 2. Sign transaction  
 
-![](https://imgur.com/a/96xkPj2)
+![](https://i.imgur.com/dtJq5Rt.png)  
 
+### 3. Remove owner  
+
+![](https://i.imgur.com/cUJt7wD.png)  
+
+### 4. Import owner when no Safe is loaded  
+
+![](https://i.imgur.com/QtjaauN.png)  
+
+## Main design decisions  
+
+### 1. Do we allow transaction confirmation only or confirmation & execution? Rejections?  
+Leave out transaction execution and rejections in the first version for simplicity. Execution should happen in the web interface. There are no proper rejections on mobile yet. We’ll introduce execution and rejections on mobile later.  
+
+### 2. One app-specific owner key vs multiple keys  
+Start with one app-specific owner key for simplicity.  
+* We don’t have data about how users want to use their owner keys on mobile.  
+* 90% of Safe owners have access to 1 Safe only ([source](https://gnosisinc.slack.com/archives/C63LQTGNB/p1598361353176200)). Which means that 90% of the Safes don't share owner keys with other Safes.  
+* Multiple owner accounts for the same Safe on one phone could result in loss of funds if someone takes hold of the phone. 
+ 
+* Counter-argument – reusing the same account for multiple Safes is bad for privacy.  
+
+### 3. Add owner via the app settings vs Safe settings  
+We agreed not to add owner from Safe settings. The same key is used for all loaded Safes.  
+* It is simpler for the first version, no premature optimisation  
+* It is how web interface behaves This is close to how web interface with external wallet behaves  
+* It’s too early to assume most users have multiple Safes that have different signer keys each  
+* We are flexible to optimise it later  
+ 
+### 4. Do we need password/PIN protection?  
+In the first version – no, because phone is already locked. Go with “Are you sure?” dialog to prevent accidental signing, add biometry/password in later iterations.  
