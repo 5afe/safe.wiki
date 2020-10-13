@@ -13,6 +13,6 @@ Addresses should always be checksummed.
 
 Used in cases where horizontal screen real estate is limited and the complete address is not super important. 
 
-- Take first 4 and last 4 digits only.
-- Example: `0x32...5e44f`
+- Take first 6 and last 4 digits only.
+- Example: `0x32ab...5e44f`
 - Potential uppercasing due to checksum is respected
