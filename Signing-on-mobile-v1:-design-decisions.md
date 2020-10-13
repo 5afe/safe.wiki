@@ -49,3 +49,9 @@ Funnel: how many users achieve successful owner import (owner_enter_seed -> owne
 
 ### 1. Import owner key  
 
+![](https://imgur.com/a/UDnDXrf)  
+
+### 2. Sign transaction  
+
+![](https://imgur.com/a/96xkPj2)
+
