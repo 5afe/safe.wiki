@@ -78,9 +78,13 @@ Start with one app-specific owner key for simplicity.
 
 ### 3. Add owner via the app settings vs Safe settings  
 We agreed not to add owner from Safe settings. The same key is used for all loaded Safes.  
+
 * It is simpler for the first version, no premature optimisation  
+
 * This is close to how web interface with external wallet behaves  
+
 * It’s too early to assume most users have multiple Safes that have different signer keys each  
+
 * We are flexible to optimise it later  
  
 ### 4. Do we need password/PIN protection?  
@@ -135,16 +139,10 @@ Remove text button 'Remove owner' below the list item, replace Etherscan link wi
 * Users will hit ‘Remove’ button accidentally.  
 * Swipe would be an option if all list items were the same and without chevrons.  
 
-![](https://i.imgur.com/UWBvwka.png)  
+![](https://i.imgur.com/XZBMvST.png)  
 
-User tests – insights, changes after user tests
-Changes: 
+## User tests – insights, changes after user tests  
+tbd  
 
-Changes after release, metrics
-tbd
-
-
-
-
-
-
+## Changes after release, metrics  
+tbd   
