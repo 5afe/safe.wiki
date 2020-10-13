@@ -16,8 +16,7 @@
 * Data should be organised by platform, release, date, there should be links to other sources and artifacts (Github issues, meeting notes, Slack discussions, Invision, Zeplin, Dovetail, Miro).
 * Data should be updated after the user feedback or user test results appear (was the decision eventually successful or not). Changes should be documented.
 
-**Links**
-Provide links to all available materials and artifacts (Github issues, meeting notes, Slack discussions, Dovetail projects, Trello workshops, Invision & Figma prototypes, Zeplin screens, Miro boards).
+**Links**: provide links to all available materials and artifacts (Github issues, meeting notes, Slack discussions, Dovetail projects, Trello workshops, Invision & Figma prototypes, Zeplin screens, Miro boards).
 
 **Platform:** is it for web or mobile, or both?
 
@@ -31,11 +30,9 @@ Provide links to all available materials and artifacts (Github issues, meeting n
 
 **Is there user research or quantitative data informing decisions made here?**
 
-**Screens**
-Add images of main user flows.
+**Screens**: add images of main user flows.
 
-**Main design decisions**
-Add final design decisions which were included in the released feature. Provide alternative versions if available. 
+**Main design decisions**: add final design decisions with reasoning. Iclude decisions which were included in the released version. Provide alternative versions if available. 
 
 **User tests – insights, changes after user tests**
 
