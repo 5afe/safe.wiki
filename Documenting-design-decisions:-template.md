@@ -30,9 +30,9 @@
 
 **Is there user research or quantitative data informing decisions made here?**
 
-**Screens**: add images of main user flows.
+**Screens**
 
-**Main design decisions**: add final design decisions with reasoning. Iclude decisions which were included in the released version. Provide alternative versions if available. 
+**Main design decisions**
 
 **User tests – insights, changes after user tests**
 
