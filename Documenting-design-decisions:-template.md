@@ -40,6 +40,3 @@ Add final design decisions which were included in the released feature. Provide 
 **User tests – insights, changes after user tests**
 
 **Changes after release, metrics**
-
-
-
