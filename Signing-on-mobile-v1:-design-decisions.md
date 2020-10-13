@@ -26,12 +26,12 @@
 **App version:** tbd  
 
 **Which problem do we solve?**  
-Inconvenient multisig signature collection on-the-go (see Gnosis Safe - 5 Inconvenient multisig signature collection on-the-go and Signing on mobile v1 #348). 
+Inconvenient multisig signature collection on-the-go (see [Gnosis Safe - 5 Inconvenient multisig signature collection on-the-go](https://docs.google.com/document/d/13EN-1B73sp3Gt3DfQTZ9zsCraX4clT6lFjL2kWcYRIQ/edit?usp=sharing) 📆 and [Signing on mobile v1 #348](https://github.com/gnosis/safe/issues/348) 🐱). 
 
 **What are the metrics and KPIs we will be measuring for this feature?**  
 Funnel: how many users achieve successful owner import (owner_enter_seed -> owner_select_account -> success).
 
-**Is there user research or quantitative data informing decisions made here?**
+**Is there user research or quantitative data informing decisions made here?**  
 [Data from discovery interviews Q1 2020](https://dovetailapp.com/projects/afb325b8-a689-4739-8f00-f42acf9aae58/data/b/f7373368-d254-4396-8db1-44bcf3ff9d9c) 💡  
 [Insights from discovery interviews Q1 2020](https://docs.google.com/presentation/d/13eQT0Z-ixOLt3-QWokzV57V8n-9tJOMrPjrHV-7HHCs/edit?usp=sharing) 💡  
 [Insights from #18 Safe Keys mobile prototype](https://docs.google.com/presentation/d/1gZtmzXEZF_ksDBGwlqxLbiu5Lf9X70N0mHGp7k09-b8/edit?usp=sharing) 💡  
