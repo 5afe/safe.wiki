@@ -31,3 +31,4 @@
 
 ## Product design
 - [[Product design principles|Product-design-principles]]
+- [[Documenting-design-decisions:-template]]
