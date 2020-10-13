@@ -162,7 +162,13 @@ Remove text button 'Remove owner' below the list item, replace Etherscan link wi
 ![](https://i.imgur.com/XZBMvST.png)  
 
 ## User tests – insights, changes after user tests  
-tbd  
+[#27 Signing On Mobile Insights](https://docs.google.com/presentation/d/1exhyCWYZXq4aXUVrhijNkoz9yfNuTqEU6kb-_iSuLjU/edit?usp=sharing) 💡   
+Recommendations:  
+* Rename 'contract version' → 'Safe version' in the Safe settings  
+* Hide derived keys under 'Show more keys'  
+* Move entry point to Safe settings  
+* Add info about where the execution needs to happen  
+* Add info that importing a key will not add anything to the assets  
 
 ## Changes after release, metrics  
 tbd   
