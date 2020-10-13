@@ -17,7 +17,7 @@
 * Data should be updated after the user feedback or user test results appear (was the decision eventually successful or not). Changes should be documented.
 
 **Links**
-* Provide links to all available materials and artifacts (Github issues, meeting notes, Slack discussions, Dovetail projects, Trello workshops, Invision & Figma prototypes, Zeplin screens, Miro boards).
+Provide links to all available materials and artifacts (Github issues, meeting notes, Slack discussions, Dovetail projects, Trello workshops, Invision & Figma prototypes, Zeplin screens, Miro boards).
 
 **Platform:** is it for web or mobile, or both?
 
@@ -32,10 +32,10 @@
 **Is there user research or quantitative data informing decisions made here?**
 
 **Screens**
-* Add images of main user flows.
+Add images of main user flows.
 
 **Main design decisions**
-* Add final design decisions which were included in the released feature. Provide alternative versions if available. 
+Add final design decisions which were included in the released feature. Provide alternative versions if available. 
 
 **User tests – insights, changes after user tests**
 
