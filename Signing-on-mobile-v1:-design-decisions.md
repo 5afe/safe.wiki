@@ -70,8 +70,11 @@ Leave out transaction execution and rejections in the first version for simplici
 
 ### 2. One app-specific owner key vs multiple keys  
 Start with one app-specific owner key for simplicity.  
+
 * We don’t have data about how users want to use their owner keys on mobile.  
+
 * 90% of Safe owners have access to 1 Safe only ([source](https://gnosisinc.slack.com/archives/C63LQTGNB/p1598361353176200)). Which means that 90% of the Safes don't share owner keys with other Safes.  
+
 * Multiple owner accounts for the same Safe on one phone could result in loss of funds if someone takes hold of the phone. 
  
 * Counter-argument – reusing the same account for multiple Safes is bad for privacy.  
@@ -94,10 +97,15 @@ In the first version – no, because phone is already locked. Go with “Are you
 
 ### 5. Wallet vs key vs account  
 Let’s call it 'owner key' instead of 'account', 'owner account' or 'wallet'. It’s not very consistent in the web interface either, a question to consider later.  
+
 * [Difference between address, account and wallet](https://twitter.com/pedrouid/status/1295789310042673157?s=20)  
+
 * You’re not really importing a ‘wallet’  
+
 * In the web interface we call it ‘owner’, ‘wallet’, ‘owner wallet’, ‘connected wallet’.  
+
 * In the future we might rename it ‘signer’, ‘key’ or ‘signing key’ everywhere.  
+
 * During user tests there was no strong preference among the users. So far in the tests they have followed the language used by the interface.  
 
 ### 6. Entry point  
@@ -106,13 +114,18 @@ The decision was to import owner key from app settings. The alternatives were:
 ![](https://i.imgur.com/dkipw9P.png)  
 
 * ‘App settings’ and ‘bottom sheet’ were selected for ‘Prototype A’ and ‘Prototype B’ respectively.  
+
 * ‘App settings’ is simpler to implement but has low discoverability.  
+
 * ‘Bottom sheet’ is more prominent but the relation between Safes and keys might be less clear.  
+
 * User test insights: both options were discoverable, although most users looked in the settings first.  
 
 ### 7. To improve discoverability or not  
 There were some ideas on improving discoverability of this feature:  
+
 * Suggest to import wallet right after the user loaded the first Safe  
+
 * In case there are Safes show a banner on Balances screen  
 
 ![](https://i.imgur.com/vN7Yf3b.png)  
@@ -121,22 +134,29 @@ There were some ideas on improving discoverability of this feature:
 
 ### 8. Loading state – full screen loader vs just the timeline  
 After the confirmation has been submitted we show full screen loader. Reasoning:  
+
 * There are multiple requests.  
+
 * To avoid multiple loaders.  
 
 ![](https://i.imgur.com/hRsA2A4.png)  
 
 ### 9. Success screen vs snackbar  
 Show snackbar after the owner key has been imported. Reasoning:   
+
 * You can’t go back from success screen, the key is already imported.  
+
 * ‘Finish’ button does nothing.  
 
 ![](https://i.imgur.com/O53sZOF.png)  
 
 ### 10. Remove button vs swipe to remove  
 Remove text button 'Remove owner' below the list item, replace Etherscan link with Delete icon. No swipe to remove. Reasoning:  
+
 * It’s a list item.  
+
 * Users will hit ‘Remove’ button accidentally.  
+
 * Swipe would be an option if all list items were the same and without chevrons.  
 
 ![](https://i.imgur.com/XZBMvST.png)  
