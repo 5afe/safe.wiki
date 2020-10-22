@@ -26,7 +26,9 @@ Gnosis Safe dashboards on Dune are tagged with the label `Gnosis Safe`. There is
   - [Landing page](https://analytics.google.com/analytics/web/#/report-home/a83220550w230799977p217024170)
   - [Landing page (Rinkeby)](https://analytics.google.com/analytics/web/#/report-home/a83220550w230830657p217110240)
 - Users have to accept the analytics cookie before they show up in the tracking. We don't track users that don't accept.
-
+- Tracking data can best be viewed via Datastudio:
+  - [Mainnet](https://datastudio.google.com/reporting/83f8c228-680e-4de2-aeff-11cc4c86cc86)
+  - [xDai](https://datastudio.google.com/reporting/66e9971c-e892-4c3d-a64f-b720be74f1a3)
 
 ## Custom events
 
@@ -69,6 +71,7 @@ Gnosis Safe dashboards on Dune are tagged with the label `Gnosis Safe`. There is
 - Default [user properties](https://support.google.com/firebase/answer/6317486?hl=en) are tracked.
 - [Personalized advertising features are disabled](https://firebase.google.com/docs/analytics/configure-data-collection?platform=ios#disable_personalized_advertising_features)
 - [[How to check tracking events with BigQuery|How-to-check-tracking-events-with-BigQuery]]
+- There is a datastudio dashboard for the data: [Mainnet](https://datastudio.google.com/reporting/f1538189-3dbb-4a25-82d5-3f9f0d8a1927)
 
 
 ## Custom user properties
