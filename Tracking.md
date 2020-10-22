@@ -89,6 +89,11 @@ User properties should be tracked with every single event.
 - `enabled` if we have push notification permission (or enabled it after previously denying)
 - `disabled` if the user denied push permission (or removed it after previously allowing)
 
+#### `num_keys_imported`
+- Integer (Tracked as String though since Firebase only allows Strings for user properties.)
+- Should be the number of imported owner keys.
+
+
 ## Screen view tracking
 
 - Every screen should be tracked as separate event.
