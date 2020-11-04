@@ -14,7 +14,7 @@
 
 - Clearly separate txs that are waiting for confirmations, which are pending and those that have been executed or cancelled.
 - Sections for each of those types: Queue and History
-  - Note: Pending transactions can only be seen be the owner submitting it -> not relevant for mobile right now.
+  - Note: Pending transactions can only be seen by the owner submitting it -> not relevant for mobile right now.
 
 ### Queue
 
