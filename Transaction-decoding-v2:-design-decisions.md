@@ -30,4 +30,12 @@ See [Data decoding v2 - Special handling for multisends #350](https://github.com
 [Insights from discovery interviews Q1 2020](https://docs.google.com/presentation/d/13eQT0Z-ixOLt3-QWokzV57V8n-9tJOMrPjrHV-7HHCs/edit?usp=sharing) 💡    
 [Roadmap Q3/Q4 2020](https://docs.google.com/presentation/d/1Ys9bYlaoEl_KyBQri3IjeI_x438mNsExMWgh32sy_T0/edit?usp=sharing) 📆    
 
+## Screens  
+
+### 1. Web – transaction details  
+
+![](https://i.imgur.com/rkuhadu.png)   
+
+
+![](https://i.imgur.com/cR7n7uj.png)  
 
