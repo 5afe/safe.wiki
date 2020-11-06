@@ -33,4 +33,5 @@
 - [[Product design principles|Product-design-principles]]
 - [[Documenting design decisions: template|Documenting-design-decisions:-template]]
 - [[Signing on mobile v1: design decisions|Signing-on-mobile-v1:-design-decisions]]  
-- [[Transaction decoding v1: design decisions|Transaction-decoding-v1:-design-decisions]]
+- [[Transaction decoding v1: design decisions|Transaction-decoding-v1:-design-decisions]]  
+- [[Transaction decoding v2: design decisions|Transaction-decoding-v2:-design-decisions]]
