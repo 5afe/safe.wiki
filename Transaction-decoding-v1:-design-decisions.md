@@ -86,4 +86,4 @@ Limit nesting levels to 10. Strings or values are not cut-off or ellipsized, the
 tbd  
 
 ## Changes after release, metrics  
-tbd  
+V2 added special decoding for multisends (see [[Transaction decoding v2: design decisions|Transaction-decoding-v2:-design-decisions]]). 
