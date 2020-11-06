@@ -39,3 +39,43 @@ See [Data decoding v2 - Special handling for multisends #350](https://github.com
 
 ![](https://i.imgur.com/cR7n7uj.png)  
 
+### 2. Mobile – multisend transaction details  
+
+![](https://i.imgur.com/YM8oJH1.png)  
+
+### 3. Non-multisend action details   
+Changes after v1: add data on top of screen for every non-multisend action.   
+
+![](https://i.imgur.com/wee7CXL.png)   
+
+## Main design decisions   
+
+### 1. Show ‘Action 1, Action 2, ...’ (like web interface does) or show identicons, addresses and function names in the actions list.   
+Web interface shows ‘Action 1, Action 2, ...’ and function names in parentheses.   
+
+![](https://i.imgur.com/UT2Y51m.png)   
+
+On mobile we decided to reuse existing elements from transactions list because less additional implementation is needed for this.   
+
+![](https://i.imgur.com/hn8AtsS.png)   
+
+### 2. Show transaction type in the actions list or not   
+There could be different transaction types in the Multisend actions list.   
+
+![](https://i.imgur.com/9VI3dw4.png)   
+
+We removed transaction type icon in the actions list in v2 for simplicity. Don’t show token and amount in case of transfers, only show function called.   
+Web is not aligned on this and shows custom tx icon for all actions, doesn’t show identicons.   
+
+![](https://i.imgur.com/fzncw1A.png)   
+
+### 3. Show ‘0 ETH’ header everywhere, for every multisend action   
+* It’s simpler (same element for all action types)   
+* Amount could be non-zero   
+* It could be ERC-20 token in the future (in v2 it can only be ETH transfer)   
+
+![](https://i.imgur.com/0mP2p7G.png)   
+
+
+
+
