@@ -76,6 +76,41 @@ Web is not aligned on this and shows custom tx icon for all actions, doesn’t s
 
 ![](https://i.imgur.com/0mP2p7G.png)   
 
+### 4. What to show when method is not available  
+Show ‘Action #’ in the list. When there's no method, there will be no parameters as well. Show undecoded data on details screen in this case.   
 
+![](https://i.imgur.com/EqSMROr.png)   
 
+![](https://i.imgur.com/XNOyhqY.png)   
 
+### 5. Always show undecoded data on multisend action details screen   
+Because sometimes parameters are unavailable.   
+
+![](https://i.imgur.com/DPIavth.png)   
+
+### 6. Which identicons to show   
+For v2 the identicon in the list should be the ‘to’ identicon of the inner transaction.   
+
+![](https://i.imgur.com/woZPJTZ.png)   
+
+In case of ‘fallback handler’ or ‘mastercopy’ actions the identicon is also the ‘to’ from action details. The address to which 0 ETH was sent is the recipient of actions ‘change mastercopy’ and ‘set fallback handler’.  
+In the normal tx list it’s different, we show identicons of new mastercopy and fallback handler in the list.  
+
+![](https://i.imgur.com/YC9MzI7.png)  
+
+### 7. Nested multisends  
+Decode only 1 level.   
+
+![](https://i.imgur.com/XC24bL8.png)   
+
+### 8. Non-multisend action details: show undecoded data   
+Show undecoded data on top of non-multisend action details screen.   
+* Because sometimes parameters are unavailable.   
+
+![](https://i.imgur.com/wee7CXL.png)   
+
+## User tests – insights, changes after user tests   
+tbd   
+
+## Changes after release, metrics   
+tbd   
