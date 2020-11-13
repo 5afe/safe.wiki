@@ -1,3 +1,5 @@
+Please note that screens are tracked as separate events with the `screen_` prefix. Details about this can be found on the [tracking overview page](https://github.com/gnosis/safe/wiki/Tracking#screen-view-tracking).
+
 | screen_name | Zeplin name | Sample screenshot | Comment |
 | ----------- | ----------- | ----------------- | ------- |
 | launch | Splash_Screen <br /> Launch | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786891-8c9f2500-9500-11ea-8900-382cbcf7504c.png" height="100" /></kbd> <kbd><img src="https://user-images.githubusercontent.com/1380529/81786885-8ad56180-9500-11ea-8352-0eb61a9764b9.png" height="100" /></kbd> |  |
