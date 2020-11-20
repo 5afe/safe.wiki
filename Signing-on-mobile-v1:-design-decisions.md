@@ -23,7 +23,7 @@
 
 **Platform:** iOS, Android  
 
-**App version:** tbd  
+**App version:** iOS 2.5.0, Android 2.5.0.    
 
 **Which problem do we solve?**  
 Inconvenient multisig signature collection on-the-go (see [Gnosis Safe - 5 Inconvenient multisig signature collection on-the-go](https://docs.google.com/document/d/13EN-1B73sp3Gt3DfQTZ9zsCraX4clT6lFjL2kWcYRIQ/edit?usp=sharing) 📆 and [Signing on mobile v1 #348](https://github.com/gnosis/safe/issues/348) 🐱). 
