@@ -39,7 +39,6 @@ Gnosis Safe dashboards on Dune are tagged with the label `Gnosis Safe`. There is
 - Safe created
   - `category: 'User'`
   - `action: 'Created a safe'`
-  - `value: <safe address>`
 - Navigation (`category: Safe Navigation`)
   - Open Safe list via Sidebar (`action: Safe List Sidebar`)
   - Open coins (`action: Coins`)
