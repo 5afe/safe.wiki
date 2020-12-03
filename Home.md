@@ -27,6 +27,7 @@
 - [[How to easily set up an ENS name and reverse lookup for a Safe on Rinkeby|How-to-easily-set-up-an-ENS-name-and-reverse-lookup-for-a-Safe-on-Rinkeby]]
 - [[How to make ERC20 "transferFrom" transaction incoming to the Safe?|How-to-make-ERC20-"transferFrom"-transaction-incoming-to-the-Safe?]]
 - [[How to get a failing Safe transaction on Rinkeby|How-to-get-a-failing-Safe-transaction-on-Rinkeby]]
+- [[How to deploy a mintable TestNFT|How-to-deploy-a-mintable-TestNFT]]
 - [Overview of different app versions](https://sites.google.com/gnosis.pm/safe/multisig-app)
 
 ## Product design
