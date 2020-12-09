@@ -21,6 +21,7 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | settings_app_advanced | App Settings (Advanced) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813576-ee26ba00-9527-11ea-8caa-e5172de477f6.png" height="100" /></kbd> |  |
 | settings_app_edit_fiat | Fiat Currency | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813577-ee26ba00-9527-11ea-95af-bc022d3bf0e5.png" height="100" /></kbd> |  |
 | settings_app_support | Get In Touch | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813579-eebf5080-9527-11ea-834f-40e31d676aa0.png" height="100" /></kbd> |  |
+| settings_app_appearance | Appearance | <kbd><img src="https://user-images.githubusercontent.com/1380529/101650729-8f350f00-3a3c-11eb-8872-4bfc3781ec56.png" height="100" /></kbd> |  |
 | settings_safe_no_safe | Settings (No Safe Loaded) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786900-8f9a1580-9500-11ea-88c3-e6a1dba33f70.png" height="100" /></kbd> |  |
 | settings_safe | Settings | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813582-eebf5080-9527-11ea-83fd-8cb3e233b74b.png" height="100" /></kbd> |  |
 | settings_safe_edit_name | Edit_Safe_Name | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813574-ed8e2380-9527-11ea-862c-6839ece3fed3.png" height="100" /></kbd> |  |
