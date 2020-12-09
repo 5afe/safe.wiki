@@ -35,4 +35,4 @@ This format has been discussed on a [Github issue](https://github.com/gnosis/saf
 
 If possible, the same rules from above apply to fiat numbers as well. Make sure to use the right amount of numbers after the decimal separator, maximum, respective to the respective fiat currency (i.e. maximum 2 for USD). 
 
-It is acceptable to use the operating system's formatter be used.
+It is acceptable to use the operating system's formatter.
