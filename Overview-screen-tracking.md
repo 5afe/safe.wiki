@@ -12,7 +12,9 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | safe_add_name | Enter_Name | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813430-bb7cc180-9527-11ea-8cad-173403a0927a.png" height="100" /></kbd> |  |
 | safe_add_ens | Enter ENS Name | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813438-bc155800-9527-11ea-954e-28ed6bfe80dd.png" height="100" /></kbd> |  |
 | transactions_no_safe | Transactions (No Safe Loaded) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786897-8f017f00-9500-11ea-95dd-63dc03c3af57.png" height="100" /> |  |
-| transactions | Transactions  <br />Transactions (Empty State) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813567-ebc46000-9527-11ea-9c1d-bd6340f76ec9.png" height="100" /></kbd> </kbd><kbd><img src="https://user-images.githubusercontent.com/1380529/81813941-642b2100-9528-11ea-8118-5e961571efe0.png" height="100" /></kbd>|  |
+| transactions | Transactions  <br />Transactions (Empty State) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813567-ebc46000-9527-11ea-9c1d-bd6340f76ec9.png" height="100" /></kbd> </kbd><kbd><img src="https://user-images.githubusercontent.com/1380529/81813941-642b2100-9528-11ea-8118-5e961571efe0.png" height="100" /></kbd>| DEPRECATED with the unified tx list. Replaced by `transactions_queue` and `transactions_history` |
+| transactions_queue | Transaction queue | TODO | |
+| transactions_history | Transaction queue | TODO | |
 | transactions_details | Transaction details (Outgoing, awaiting) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813570-ec5cf680-9527-11ea-8bba-4df4ac003d05.png" height="100" /></kbd> |  |
 | transactions_details_advanced | Advanced (Transaction details) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813572-ecf58d00-9527-11ea-9caf-e7cd77b8fbc4.png" height="100" /></kbd> |  |
 | transactions_details_action |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/91849530-86be8280-ec5c-11ea-9689-bab413a4366f.png" height="100" /></kbd> |  |
