@@ -23,14 +23,14 @@ tbd
 **Is there user research or quantitative data informing decisions made here?**  
 [#24 Safe Apps & Layout Redesign user tests insights](https://docs.google.com/presentation/d/1zIi1uJrzLOS6T9B2qFgMr6_-gxXpYrvY5dWh-FUAbEw/edit) 💡  
 [#26 Safe Multisig Transactions user tests insights](https://docs.google.com/presentation/d/12ZRbsU8lQAldaWiUllIfwRWpqt6dEoXxqw9tyFmdX5A/edit?usp=sharing) 💡   
-[#29 Quick Transaction List tests insights](https://docs.google.com/document/d/1t4_pumT-XO-cva6hBwjm4Am1RjryyVWjflzpuyh_Oh0/edit#29 Quick Transaction List insights) 💡   
+[#29 Quick Transaction List tests insights](https://docs.google.com/document/d/1t4_pumT-XO-cva6hBwjm4Am1RjryyVWjflzpuyh_Oh0/edit#) 💡   
 [#30 Rejections & Advanced Parameters user tests insights](https://docs.google.com/presentation/d/1rOGaE9u7Q3R_yW_eN4kalCKlAZK6sAFEFFGN4l20Qps/edit?usp=sharing) 💡   
  
 ## Screens   
 
 ### 1. Queue  
 
-![Queue](https://imgur.com/chRqHWk)
+![Queue](https://i.imgur.com/chRqHWk.png)
 
 ### 2. History  
 
