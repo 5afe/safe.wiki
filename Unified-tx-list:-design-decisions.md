@@ -26,21 +26,22 @@ tbd
 [#29 Quick Transaction List tests insights](https://docs.google.com/document/d/1t4_pumT-XO-cva6hBwjm4Am1RjryyVWjflzpuyh_Oh0/edit#29 Quick Transaction List insights) 💡   
 [#30 Rejections & Advanced Parameters user tests insights](https://docs.google.com/presentation/d/1rOGaE9u7Q3R_yW_eN4kalCKlAZK6sAFEFFGN4l20Qps/edit?usp=sharing) 💡   
  
-## User flows  
+## Screens   
 
-1. Import owner key  
-2. Sign transaction  
-3. Remove owner  
-4. Import owner when no Safe is loaded  
+### 1. Queue  
 
-### 1. Import owner key  
+![Queue](https://imgur.com/chRqHWk)
 
-### 2. Sign transaction  
+### 2. History  
+
+### 3. Only one next transaction   
+
+### 4. Nothing in queue   
 
 
 ## Main design decisions  
 
-### 1. ...  
+### 1. Structure with two lists  
 
 ...  
 
