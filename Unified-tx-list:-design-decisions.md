@@ -125,10 +125,39 @@ Reasoning:
 
 * See [How should transactions be sorted](https://github.com/gnosis/safe/wiki/How-should-transactions-be-sorted) 📔   
 
+### 6. Remove column sorting   
+
+Previously, in the web interface you could click column headers to sort items:   
+
+![Columns](https://i.imgur.com/FDvjqxF.png)   
+
+We decided to remove the table header. Reasoning:   
+* Simplicity, reduce clutter.   
+* Flexibility: without column headers we can show any information we like.   
+* Consistency: mobile doesn’t have sorting.   
+
+### 7. Action names, 0 ETH, ‘n/a’   
+
+Previously, we displayed n/a in the amount column for settings changes, contract interactions and Safe app transactions. There was no particular reasoning behind this. It is the equivalent of 0 ETH amount:   
+
+![N/a](https://i.imgur.com/k6n3Phe.png)   
+
+This was changed to ‘0 ETH’ after [Layout redesign user tests](https://docs.google.com/presentation/d/1zIi1uJrzLOS6T9B2qFgMr6_-gxXpYrvY5dWh-FUAbEw/edit?usp=sharing) 💡. With the release of data decoding it was changed to action name for contract interactions (or the number of actions for multisend):   
+
+[https://i.imgur.com/DHMJxTO.png](Action names)   
+
+Reasoning:    
+* Action name is more useful than ‘0 ETH’.    
+
+### 8. Transaction statuses   
+
+Possible transaction statuses are success, failed, cancelled (not shown in the first version), awaiting confirmations, awaiting your confirmation, awaiting execution and pending (see [Safe transaction states](https://github.com/gnosis/safe/wiki/Safe-transaction-states) 📔). Awaiting statuses were changed from grey to orange. They now have a dot. These statuses require action and the dot highlights it:   
+
+*********************************************
+
+
 ## User tests – insights, changes after user tests  
-[#27 Signing On Mobile Insights](https://docs.google.com/presentation/d/1exhyCWYZXq4aXUVrhijNkoz9yfNuTqEU6kb-_iSuLjU/edit?usp=sharing) 💡   
-Recommendations:  
-...
+tbd
 
 ## Changes after release, metrics  
 tbd   
