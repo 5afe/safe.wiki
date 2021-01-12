@@ -30,24 +30,58 @@ tbd
 
 ### 1. Queue  
 
-![Queue](https://i.imgur.com/chRqHWk.png)
+![Queue](https://i.imgur.com/chRqHWk.png)   
 
 ### 2. History  
 
+![History](https://i.imgur.com/YysMLS2.png)   
+
 ### 3. Only one next transaction   
+
+![Only one next transaction](https://i.imgur.com/l0uu8A8.png)   
 
 ### 4. Nothing in queue   
 
+![Nothing in queue](https://i.imgur.com/JDCjHEl.png)   
 
 ## Main design decisions  
 
 ### 1. Structure with two lists  
 
-...  
+Previously, there was a single list on web and mobile. Web had column sorting and pagination. Mobile had 2 sections – ‘Queue’ for awaiting transactions and ‘History’ for past transactions:   
 
-### 2. ...  
+![Previous version](https://i.imgur.com/7FTzhLI.png)   
 
-...
+After several iterations and a quick round of user tests we chose a structure with 2 separate tabs: ‘Queue’ and ‘History’. ‘Queue’ tab has 2 sections – ‘Next transaction’ for a transaction that needs to be executed first (with the lowest nonce) and ‘Queue’ for other awaiting transactions. Reasoning:  
+* Faster implementation. Nonces in the queue are sorted ascending, in history they are sorted descending. Two different sortings in one list could cause problems with pagination and therefore are harder to implement.    
+* UX argument: it’s easier to find awaiting transactions than when there’s one list. It’s easy to see a transaction that needs to be executed first.   
+* Results of quick user tests: 4 out of 5 users preferred the version with 2 lists.   
+The alternatives were:   
+1. Switch between queue and history in the sidebar:   
+
+![Sidebar](https://i.imgur.com/CpVI2Jo.png)   
+
+2. Fixed ‘Next transaction’ on top, tabs below:   
+
+![Fixed 'Next'](https://i.imgur.com/ercvUpf.png)   
+
+3. Single list, next transaction on top, ‘Show more’ button to expand all queued transactions, history below:   
+
+![Show more](https://i.imgur.com/r2NQCI7.png)   
+
+### 2. Which tab to open first  
+
+Queue tab always opens first on session start. Switching Safes does not alter the selection of the tabs (on mobile only). Switch between bottom tabs resets the tab to the “queued” (Android only). Reasoning:   
+* This is predictable behaviour. There are no examples of apps which open different tabs depending on the content. 
+Queue is more important. People probably check it more often than history.   
+* On mobile, ‘Settings’ and ‘Assets’ tabs work the same: on session start the first tab opens.   
+* This option won [voting on Slack](https://gnosisinc.slack.com/archives/CQB729LLF/p1606391049085400?thread_ts=1606322938.074900&cid=CQB729LLF) 📣.  
+* However, one person during Rejections user tests saw an empty state and didn’t notice there were two tabs (see [insights](https://docs.google.com/presentation/d/1rOGaE9u7Q3R_yW_eN4kalCKlAZK6sAFEFFGN4l20Qps/edit?usp=sharing) 💡). People who participated in quick user tests didn’t see an empty state so their choice was probably not informed.   
+The alternatives were:   
+1. Always open history, no matter if the queue is empty or not.   
+2. Open history when the queue is empty, open queue if it's not empty.   
+3. Open the queue when it's not empty, but hide tabs (and thereby open history) when the queue is empty.   
+4. Remember your last viewed tab from the last session.   
 
 ### 3. ...   
 
