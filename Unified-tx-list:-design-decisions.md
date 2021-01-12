@@ -56,7 +56,9 @@ After several iterations and a quick round of user tests we chose a structure wi
 * Faster implementation. Nonces in the queue are sorted ascending, in history they are sorted descending. Two different sortings in one list could cause problems with pagination and therefore are harder to implement.    
 * UX argument: it’s easier to find awaiting transactions than when there’s one list. It’s easy to see a transaction that needs to be executed first.   
 * Results of quick user tests: 4 out of 5 users preferred the version with 2 lists.   
+
 The alternatives were:   
+
 1. Switch between queue and history in the sidebar:   
 
 ![Sidebar](https://i.imgur.com/CpVI2Jo.png)   
@@ -77,20 +79,51 @@ Queue is more important. People probably check it more often than history.
 * On mobile, ‘Settings’ and ‘Assets’ tabs work the same: on session start the first tab opens.   
 * This option won [voting on Slack](https://gnosisinc.slack.com/archives/CQB729LLF/p1606391049085400?thread_ts=1606322938.074900&cid=CQB729LLF) 📣.  
 * However, one person during Rejections user tests saw an empty state and didn’t notice there were two tabs (see [insights](https://docs.google.com/presentation/d/1rOGaE9u7Q3R_yW_eN4kalCKlAZK6sAFEFFGN4l20Qps/edit?usp=sharing) 💡). People who participated in quick user tests didn’t see an empty state so their choice was probably not informed.   
+
 The alternatives were:   
+
 1. Always open history, no matter if the queue is empty or not.   
 2. Open history when the queue is empty, open queue if it's not empty.   
 3. Open the queue when it's not empty, but hide tabs (and thereby open history) when the queue is empty.   
 4. Remember your last viewed tab from the last session.   
 
-### 3. ...   
+### 3. Remove pagination in the web interface   
 
-...
+In the web interface you had to click through pages to see past transactions:   
+
+![Pagination](https://i.imgur.com/sRLjfBp.png)   
+
+We decided to change it to infinite scroll. When the next page is loading, we show loading indicator. Reasoning:   
+
+* Simplicity: no need for additional clicks.   
+* Negative feedback from users ([‘it looks like a database turned into UI’](https://dovetailapp.com/projects/20fc9eec-f53c-4c0e-9b82-ac927391424d/data/21354889-dee2-4ab6-8998-b0f4b8166143#v=ewAiAGgAIgA6ACIANgBjADAANgBlADYANwA1AC0AYwBmADQANwAtADQAYgA0AGEALQA5AGMANAA4AC0AMwBiADAAYgBjAGEANwA1AGIAZAA2ADgAIgB9AA)).   
+* Previous version didn’t show more than 200 transactions (so the total number was incorrect). Now we show all transactions.   
  
-### 4. ...    
-...
+### 4. Next transaction    
 
+When there are multiple awaiting transactions they have to be executed in a specific order. The one with the lowest nonce needs to be executed first (unless the nonce is missing, in this case the next lowest nonce is not the current Safe nonce, there is no Next transaction section). Calling it ‘next transaction’ and fixing it on top of other awaiting transactions is a way to highlight it.   
 
+![Next transaction](https://i.imgur.com/wVDm2zd.png)   
+
+‘Next transaction’ section performed well during [Transactions user tests](https://docs.google.com/presentation/d/12ZRbsU8lQAldaWiUllIfwRWpqt6dEoXxqw9tyFmdX5A/edit?usp=sharing) 💡. On mobile there were queue and history from the start but there was no next transaction because there’s no execution on mobile.   
+
+### 5. Sorting nonces   
+
+Previously, web and mobile had incompatible ways to identify a transaction which led to difficulties finding a specific transaction. Web interface had IDs (which is a different thing from nonces):   
+
+![IDs](https://i.imgur.com/OQnwev6.png)   
+
+Mobile had nonces (for outgoing transactions only). At some point we had nonces in the queue only but then we brought them back to history:   
+
+![Nonces mobile](https://i.imgur.com/vN83MCR.png)   
+
+The decision is to sort nonces in the queue in ascending order and in history in descending order:   
+
+![Nonces sorting](https://i.imgur.com/NUDLs4x.png)   
+
+Reasoning:   
+
+* See [How should transactions be sorted](https://github.com/gnosis/safe/wiki/How-should-transactions-be-sorted) 📔   
 
 ## User tests – insights, changes after user tests  
 [#27 Signing On Mobile Insights](https://docs.google.com/presentation/d/1exhyCWYZXq4aXUVrhijNkoz9yfNuTqEU6kb-_iSuLjU/edit?usp=sharing) 💡   
