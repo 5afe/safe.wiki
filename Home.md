@@ -37,3 +37,4 @@
 - [[Transaction decoding v1: design decisions|Transaction-decoding-v1:-design-decisions]]  
 - [[Transaction decoding v2: design decisions|Transaction-decoding-v2:-design-decisions]]
 - [[Unified tx list: design decisions|Unified-tx-list:-design-decisions]]  
+- [[Known addresses: design decisions|Known-addresses:-design-decisions]]  
