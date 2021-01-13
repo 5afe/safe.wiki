@@ -25,7 +25,68 @@ tbd
  
 ## Screens   
 
-### 1. Contract interaction (undecoded data)   
+### 1. Contract interaction (undecoded data) – known address   
+
+![Undecoded data](https://i.imgur.com/KE0ZRGA.png)   
+
+### 2. Contract interaction (data decoded) – known address   
+
+![Decoded data](https://i.imgur.com/LJA6sWV.png)   
+
+### 3. Contract interaction (ERC20 token approval) – known address   
+
+![ERC-20 approval](https://i.imgur.com/4vUaq7O.png)   
+
+### 4. Send – known address   
+
+![Send](https://i.imgur.com/OgZr9LX.png)   
+
+### 5. Settings change – add owner   
+
+![Add owner](https://i.imgur.com/ljlPVyg.png)   
+
+### 6. Safe app transaction – known address   
+
+![Safe app](https://i.imgur.com/tzUyHGK.png)   
+
+### 7. NFT transfer – known address   
+
+![NFT](https://i.imgur.com/xgkaZFq.png)   
+
+### 8. Contract interaction when known address is in an address book   
+
+![Address book](https://i.imgur.com/Iex0bHb.png)   
+
+### 9. Contract interaction, known address is in an address book (approveHash call of an imported Safe to another imported Safe)   
+
+![approveHash](https://i.imgur.com/29u8b7s.png)   
+
+### 10. Contract interaction when there is no mapping   
+
+![No mapping](https://i.imgur.com/cxzg0aN.png)   
+
+### 11. Replace owner – known address   
+
+![Replace owner](https://i.imgur.com/N0OUoJz.png)   
+
+### 12. Remove owner – known address   
+
+![Remove owner](https://i.imgur.com/jLx7prf.png)   
+
+### 13. Set fallback handler – known address   
+
+![Set fallback handler](https://i.imgur.com/X0RzTgJ.png)   
+
+### 14. Change mastercopy – known address   
+
+![Mastercopy](https://i.imgur.com/Pm1R2ZI.png)   
+
+### 15. Safe creation – known address   
+
+![Create Safe](https://i.imgur.com/l70ffDK.png)   
+
+### 16. Enable module – known address   
+
 
 
 
