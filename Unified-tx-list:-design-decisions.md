@@ -144,7 +144,7 @@ Previously, we displayed n/a in the amount column for settings changes, contract
 
 This was changed to ‘0 ETH’ after [Layout redesign user tests](https://docs.google.com/presentation/d/1zIi1uJrzLOS6T9B2qFgMr6_-gxXpYrvY5dWh-FUAbEw/edit?usp=sharing) 💡. With the release of data decoding it was changed to action name for contract interactions (or the number of actions for multisend):   
 
-[https://i.imgur.com/DHMJxTO.png](Action names)   
+![Action names](https://i.imgur.com/DHMJxTO.png)  
 
 Reasoning:    
 * Action name is more useful than ‘0 ETH’.    
@@ -185,8 +185,8 @@ Previously, we displayed the exact timestamps everywhere: ‘Dec 17, 2020 - 12:4
 Time intervals for queued transaction are:   
 * < 1 min difference → just now   
 * < 1 hour difference → x min ago   
-* < 24 hours difference → 1 hour ago | x hours ago   
-* > 24 hours difference → 1 day ago | x days ago   
+* Less than 24 hours difference → 1 hour ago | x hours ago   
+* More than 24 hours difference → 1 day ago | x days ago   
 The date shown is creation date everywhere.    
 History shows hour and minute. Date is shown as a section header. The exact time is shown on hover (web only):   
 
