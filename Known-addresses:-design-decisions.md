@@ -87,22 +87,58 @@ tbd
 
 ### 16. Enable module – known address   
 
+![Enable module](https://i.imgur.com/XC0Uz8O.png)   
 
+### 17. Disable module – known address   
 
+![Disable module](https://i.imgur.com/WLg9KWE.png)   
 
 ## Main design decisions  
 
-### 1. ...  
+### 1. How to display known addresses  
 
-...   
+The simplest solution is to change the name and swap the identicon for a logo:   
 
-### 2. ...  
+![Address](https://i.imgur.com/B6hSOv2.png)    
 
-...   
+The alternatives were to show different labels and checkmarks:   
 
-### 3. ...   
+![Badges](https://i.imgur.com/tsb8YO8.png)   
 
-...   
+### 2. To show mapping or not when a parameter inside decoded data is a known address  
+
+Don’t look for addresses inside decoded data in the first version.  
+
+![Inside decoded](https://i.imgur.com/7fNfyKA.png)      
+
+### 3. How to differentiate from address book entries   
+
+In the first version there is no visual differentiation. Reasoning:   
+
+* Faster shipping: reuse existing UI.    
+
+However, in the future the user should be able to visually differentiate between local address book entries, safe app names and known contracts. If the same Safe is observed by different owners with different address books they could have different appearance for the same contracts. This can be confusing.   
+ 
+Not applicable on mobile because there is no address book.   
+
+### 4. Does address book or backend have a priority   
+
+Local address book name has a priority over the name that came from backend. We show identicon and custom name when the user has added a known contract to the address book:   
+
+![Address book](https://i.imgur.com/2EiSFya.png)   
+
+Reasoning:   
+
+* Faster shipping: reuse existing UI.    
+* If the backend had a priority over custom names it could cause confusion.   
+ 
+Not applicable on mobile because there is no address book.   
+
+### 5. To show Safe app logo for Safe apps transactions or not   
+
+Safe apps transactions are a different feature and part of the unified transaction list issue. We show them as contract interactions.   
+
+![Safe apps](https://i.imgur.com/gA4IiGE.png)   
 
 ## User tests – insights, changes after user tests  
 tbd
