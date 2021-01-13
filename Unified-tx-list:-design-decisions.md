@@ -183,10 +183,10 @@ Previously, we displayed the exact timestamps everywhere: ‘Dec 17, 2020 - 12:4
 ![Date](https://i.imgur.com/WsehsEq.png)   
 
 Time intervals for queued transaction are:   
-< 1 min difference → just now   
-< 1 hour difference → x min ago   
-< 24 hours difference → 1 hour ago | x hours ago   
-> 24 hours difference → 1 day ago | x days ago   
+* < 1 min difference → just now   
+* < 1 hour difference → x min ago   
+* < 24 hours difference → 1 hour ago | x hours ago   
+* > 24 hours difference → 1 day ago | x days ago   
 The date shown is creation date everywhere.    
 History shows hour and minute. Date is shown as a section header. The exact time is shown on hover (web only):   
 
