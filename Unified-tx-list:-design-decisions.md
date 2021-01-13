@@ -187,6 +187,7 @@ Time intervals for queued transaction are:
 * < 1 hour difference → x min ago   
 * Less than 24 hours difference → 1 hour ago | x hours ago   
 * More than 24 hours difference → 1 day ago | x days ago   
+
 The date shown is creation date everywhere.    
 History shows hour and minute. Date is shown as a section header. The exact time is shown on hover (web only):   
 
@@ -220,9 +221,34 @@ For awaiting transactions we show how many owners confirmed:
 Reasoning:    
 * No need to open tx details to see how many confirmations are needed.   
  
+### 14. Token logos   
 
+Previously, there were no token logos in the web interface:   
 
+![No token logos](https://i.imgur.com/4jXdJPi.png)   
 
+We decided to add them because we have space and it’s easier to identify which token has been sent:   
+
+![Token logos](https://i.imgur.com/3h3aBZO.png)   
+
+There are no token logos on mobile because there is little horizontal space.   
+
+### 15. Transactions with the same nonce   
+
+Transactions with the same nonce are grouped.   
+
+![Same nonce](https://i.imgur.com/yaHgwxu.png)   
+
+The alternative was to show them as separate transactions but add alert icons next to nonces:   
+
+![Same nonce alert](https://i.imgur.com/CBzMGOl.png)   
+
+Grouped version was chosen because:    
+* Transactions are associated with each other visually.   
+* With alert icons it looks like an error, while same nonce transactions are not always a result of an error, they can be initiated to cancel a transaction.   
+* 'Separate' version is not easier to implement.   
+
+Transactions with the same nonce are sorted by creation date.   
 
 ## User tests – insights, changes after user tests  
 tbd
