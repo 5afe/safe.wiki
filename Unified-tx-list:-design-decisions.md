@@ -153,7 +153,75 @@ Reasoning:
 
 Possible transaction statuses are success, failed, cancelled (not shown in the first version), awaiting confirmations, awaiting your confirmation, awaiting execution and pending (see [Safe transaction states](https://github.com/gnosis/safe/wiki/Safe-transaction-states) 📔). Awaiting statuses were changed from grey to orange. They now have a dot. These statuses require action and the dot highlights it:   
 
-*********************************************
+![Orange dot](https://i.imgur.com/pmAI5dp.png)   
+
+### 9. ‘Pending’ status   
+
+There can only be one pending transaction at a time and it’s always in the ‘next’ section:   
+
+![Pending](https://i.imgur.com/ld5wxtn.png)   
+
+Pending is specific to the device, only the executor sees it. There’s no pending on mobile because there’s no execution on mobile. Pending transaction is shown as ‘awaiting execution’:   
+
+![Pending on mobile](https://i.imgur.com/xveUfxL.png)   
+
+### 10. Remove identicons on mobile   
+
+Previously, mobile app displayed identicons in the tx list:   
+
+![Identicons](https://i.imgur.com/yIAFt8p.png)   
+
+This was reused from the legacy app. We decided to remove them. Reasoning:   
+
+* More uniform layout. The new app has new transaction types. Some types have an identicon and some haven’t, which resulted in ‘jumpiness’ and clutter.   
+* Consistency: web interface doesn’t show them.   
+
+### 11. Date and time format   
+
+Previously, we displayed the exact timestamps everywhere: ‘Dec 17, 2020 - 12:46:48’. We decided to show time in the queue in ‘... ago’ format. The exact date is shown on hover (web only):   
+
+![Date](https://i.imgur.com/WsehsEq.png)   
+
+Time intervals for queued transaction are:   
+< 1 min difference → just now   
+< 1 hour difference → x min ago   
+< 24 hours difference → 1 hour ago | x hours ago   
+> 24 hours difference → 1 day ago | x days ago   
+The date shown is creation date everywhere.    
+History shows hour and minute. Date is shown as a section header. The exact time is shown on hover (web only):   
+
+![Time](https://i.imgur.com/xdyfY0W.png)   
+
+Reasoning:   
+
+* This was recommended after [Layout redesign user tests](https://docs.google.com/presentation/d/1zIi1uJrzLOS6T9B2qFgMr6_-gxXpYrvY5dWh-FUAbEw/edit?usp=sharing) 💡.    
+* The exact second when a transaction was created is not important. 
+* In the queue we don’t have a date as a section header so hours and minutes won’t make sense.    
+* In history we have dates as section headers so showing something like ‘Dec 17, 2020 - 12:46:48’ would result in duplication.   
+
+### 12. Quick actions (web only)   
+
+Quick actions are buttons with which you can confirm, cancel or execute a transaction. They are shown on hover:   
+
+![Quick actions](https://i.imgur.com/QnkoSPG.png)   
+
+Reasoning:   
+
+* No need to open tx details to perform an action. Especially handy when the user has many awaiting transactions.   
+ 
+There are no quick actions on mobile.   
+
+### 13. Number of confirmations   
+
+For awaiting transactions we show how many owners confirmed:   
+
+![Confirmations](https://i.imgur.com/0MWiI7O.png)   
+
+Reasoning:    
+* No need to open tx details to see how many confirmations are needed.   
+ 
+
+
 
 
 ## User tests – insights, changes after user tests  
