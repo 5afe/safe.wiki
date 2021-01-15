@@ -131,8 +131,8 @@ User properties should be tracked with every single event.
 
 #### `user_onboarding_owner_skip`
 
-- Triggered when clicking the `Skip` during onboarding, after adding a Safe when aksing users to import their owner key.
+- Triggered when clicking the `Skip` during onboarding, after adding a Safe when asking users to import their owner key.
 
 #### `user_onboarding_owner_import`
 
-- Triggered when clicking the `Import` during onboarding, after adding a Safe when aksing users to import their owner key.
+- Triggered when clicking the `Import` during onboarding, after adding a Safe when asking users to import their owner key.
