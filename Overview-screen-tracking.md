@@ -11,6 +11,7 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | safe_add_address | Enter_Safe_Address | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813425-ba4b9480-9527-11ea-8941-141da0236d42.png" height="100" /></kbd> |  |
 | safe_add_name | Enter_Name | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813430-bb7cc180-9527-11ea-8cad-173403a0927a.png" height="100" /></kbd> |  |
 | safe_add_ens | Enter ENS Name | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813438-bc155800-9527-11ea-954e-28ed6bfe80dd.png" height="100" /></kbd> |  |
+| safe_add_owner | Safe loaded | <kbd><img src="https://user-images.githubusercontent.com/1380529/104753675-9d233180-5758-11eb-8ad2-777851a2b62b.png" height="100" /></kbd> |  |
 | transactions_no_safe | Transactions (No Safe Loaded) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786897-8f017f00-9500-11ea-95dd-63dc03c3af57.png" height="100" /> |  |
 | transactions | Transactions  <br />Transactions (Empty State) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813567-ebc46000-9527-11ea-9c1d-bd6340f76ec9.png" height="100" /></kbd> </kbd><kbd><img src="https://user-images.githubusercontent.com/1380529/81813941-642b2100-9528-11ea-8118-5e961571efe0.png" height="100" /></kbd>| DEPRECATED with the unified tx list. Replaced by `transactions_queue` and `transactions_history` |
 | transactions_queue | Transaction queue | TODO | |
@@ -31,5 +32,6 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | camera | Camera | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813410-b6b80d80-9527-11ea-85f3-903c444e8744.png" height="100" /></kbd> |  |
 | safe_receive | Receive | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813416-b881d100-9527-11ea-990d-15508012d2c9.png" height="100" /></kbd> |  |
 | safe_switch | Switch Safes (3 Safes) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813419-b9b2fe00-9527-11ea-99d7-e247a381f442.png" height="100" /></kbd> |  |
+| owner_info | Onboarding (signing on mobile) | <kbd><img src="https://user-images.githubusercontent.com/1380529/104753674-9bf20480-5758-11eb-8fc8-66df0f5aa84a.png" height="100" /></kbd> |  |
 | owner_enter_seed | Enter seed | <kbd><img src="https://user-images.githubusercontent.com/1380529/94897394-d24c9200-048f-11eb-97c2-fda8e52ad74a.png" height="100" /></kbd><kbd><img src="https://user-images.githubusercontent.com/1380529/94897401-d4165580-048f-11eb-974c-3468df2a195e.png" height="100" /></kbd> |  |
 | owner_select_account | Import owner - Select | <kbd><img src="https://user-images.githubusercontent.com/1380529/94897403-d4aeec00-048f-11eb-8af3-deb277d47e6b.png" height="100" /></kbd> |  |
