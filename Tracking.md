@@ -121,4 +121,18 @@ User properties should be tracked with every single event.
 
 - Triggered each time a transaction has been confirmed with the imported owner key.
 
+#### `user_banner_owner_skip`
 
+- Triggered when clicking the `x` on the banner to ask users to import their owner key.
+
+#### `user_banner_owner_import`
+
+- Triggered when clicking the `Import` on the banner to ask users to import their owner key.
+
+#### `user_onboarding_owner_skip`
+
+- Triggered when clicking the `Skip` during onboarding, after adding a Safe when aksing users to import their owner key.
+
+#### `user_onboarding_owner_import`
+
+- Triggered when clicking the `Import` during onboarding, after adding a Safe when aksing users to import their owner key.
