@@ -113,6 +113,12 @@ User properties should be tracked with every single event.
 
 - Triggered each time after successfully importing an owner key.
 
+###### Params
+
+- `import_type` (String): `seed` or `key`
+
 #### `user_transaction_confirmed` 
 
 - Triggered each time a transaction has been confirmed with the imported owner key.
+
+
