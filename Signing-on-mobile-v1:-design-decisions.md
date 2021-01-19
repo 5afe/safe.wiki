@@ -171,4 +171,4 @@ Recommendations:
 * Add info that importing a key will not add anything to the assets  
 
 ## Changes after release, metrics  
-tbd   
+See [Mobile signing v2 #380](https://app.zenhub.com/workspaces/safe-multisig---mobile-5c1b98250e13551e8aae81eb/issues/gnosis/safe/380) 🐱
