@@ -20,11 +20,79 @@ See tracking in [Mobile signing v2 #380](https://app.zenhub.com/workspaces/safe-
 
 ## Screens
 
-### 1. Import owner key   
-### 2. Discoverability   
-### 3. Sign transaction – the last confirmation before execution   
-### 4. Sign transaction – not the last confirmation before execution   
-### 5. Remove owner   
+1. Import owner key   
+2. Discoverability   
+3. Sign transaction – the last confirmation before execution   
+4. Sign transaction – not the last confirmation before execution   
+5. Remove owner   
 
 ### 1. Import owner key   
+
+![Import](https://i.imgur.com/15mogG7.png)   
+
+### 2. Discoverability    
+
+![Discoverability](https://i.imgur.com/58EfzSp.png)   
+
+### 3. Sign transaction – the last confirmation before execution   
+
+![Sign](https://i.imgur.com/TvcA0b0.png)   
+
+### 4. Sign transaction – not the last confirmation before execution   
+
+![Sign](https://i.imgur.com/fkffOH6.png)   
+
+### 5. Remove owner   
+ 
+![Remove owner](https://i.imgur.com/uRysbGv.png)   
+
+## Main design decisions   
+
+### 1. Add onboarding screen before importing owner   
+
+![Onboarding](https://i.imgur.com/6CHh7kZ.png)   
+
+Reasoning:    
+* This was recommended after [user tests](https://docs.google.com/presentation/d/1exhyCWYZXq4aXUVrhijNkoz9yfNuTqEU6kb-_iSuLjU/edit?usp=sharing). A user expected their Metamask balances to be added to Safe assets.
+* Users wondered if we store a private key or a seed phrase and how secure is that.   
+* We only support hardware wallets and Metamask, it should be explicitly stated somewhere.   
+
+The alternative was to show onboarding slides with the same information:   
+
+![Onboarding slides](https://i.imgur.com/JOgLTGg.png)   
+
+Single screen was selected because:   
+* This is an overused pattern and people click through these screens without reading. With a single screen it’s more likely that people will read.   
+
+### 2. Show onboarding screen once or every time?   
+Show it every time the user imports an owner. Reasoning:   
+* Faster shipping: not implementing additional logic.   
+
+### 3. Hide derived keys under 'Show more derived keys' button   
+
+![Show more](https://i.imgur.com/MQgs4WN.png)   
+
+In v2 to view derived keys you have to tap ‘Show more derived keys’. The first version displayed derived keys upfront. Reasoning:   
+* It’s an advanced feature. Less advanced users were confused about derived keys during user tests.    
+* Most users will import a default owner key.   
+
+### 4. Allow import private key   
+
+In the first version you could only import a seed phrase. We don’t store seed phrase in the app, we only store private key. In v2 you can enter either a seed phrase or a private key.   
+
+![Enter key or seed](https://i.imgur.com/aFRDu6w.png)   
+
+Reasoning:    
+* Seed phrase import was chosen for faster shipping in v1, we agreed to add more options later.   
+* It is more convenient to export private key from MetaMask than a seed phrase.   
+* Security: it may be more secure to import just a private key without seed phrase because seed phrase will provide access to all derived keys.   
+
+### 5. Allow users to select what they want to import – seed or private key? Single field or separate fields?   
+
+Initially there was a version where the user chooses what they want to import and they are taken to the respective flow.   
+
+
+
+
+
 
