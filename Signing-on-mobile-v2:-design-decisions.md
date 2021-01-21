@@ -50,7 +50,7 @@ See tracking in [Mobile signing v2 #380](https://app.zenhub.com/workspaces/safe-
 
 ### 1. Add onboarding screen before importing owner   
 
-![Onboarding](https://i.imgur.com/6CHh7kZ.png)   
+![](https://i.imgur.com/DEtIese.png)   
 
 Reasoning:    
 * This was recommended after [user tests](https://docs.google.com/presentation/d/1exhyCWYZXq4aXUVrhijNkoz9yfNuTqEU6kb-_iSuLjU/edit?usp=sharing). A user expected their Metamask balances to be added to Safe assets.
