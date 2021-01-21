@@ -91,8 +91,46 @@ Reasoning:
 
 Initially there was a version where the user chooses what they want to import and they are taken to the respective flow.   
 
+![Enter options](https://i.imgur.com/aAQZYxV.png)   
 
+When importing a private key they were supposed to paste their private key from clipboard. When importing seed phrase they were supposed to type their seed phrase manually.   
 
+![Paste](https://i.imgur.com/MdQVsQI.png)   
 
+We decided for a combined input field where you can both paste by long tap and type manually.   
+
+![Paste](https://i.imgur.com/3LhVmib.png)   
+
+Reasoning:   
+* It’s possible to implement.   
+* No need for additional step (choosing what you want to import).   
+
+### 6. Info about where execution needs to happen   
+
+It wasn’t clear for the users that execution is not possible in the mobile app. After user tests it was recommended to add info about where execution needs to happen.    
+
+Final decision: add an alert icon and text to confirmation timeline.   
+
+![Execution](https://i.imgur.com/D62lrkA.png)   
+
+The alternative was to add screens with a horizontal timeline (like in confirmation popups in the web interface). The timeline shows where the user is in the process of submitting a transaction:   
+
+![Web timeline](https://i.imgur.com/AQKnFPB.png)   
+
+Decision: don’t add these screens for faster shipping.   
+
+### 7. Discoverability   
+
+In v1 the entry point for importing an owner was in the app settings. It’s not the most prominent place. Not that many users imported an owner ([source](https://app.slack.com/client/T58NW6E06/CQB729LLF/thread/CQB729LLF-1609952598.391600) 📣). After user tests it was recommended to add more entry points for better discoverability.    
+The options were:   
+
+1. Offer to import an owner on Success screen after loading Safe. Only applies to users who load Safe.    
+2. Banner on Assets. Only applies to users who have Safes loaded.   
+3. Ask before loading the first Safe what they want to do, do they want to load a Safe only or an owner key too. Only applies to new users who don't have Safes loaded.    
+4. Onboarding with info about features before we offer to load the first Safe. Only applies to new users who don't have Safes loaded.   
+
+![Discoverability](https://i.imgur.com/GzTXhda.png)   
+
+Decision: options 1 – offer to import an owner after loading Safe and 2 – banner.   
 
 
