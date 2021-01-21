@@ -20,11 +20,11 @@ See tracking in [Mobile signing v2 #380](https://app.zenhub.com/workspaces/safe-
 
 ## Screens
 
-1. Import owner key   
-2. Discoverability   
-3. Sign transaction – the last confirmation before execution   
-4. Sign transaction – not the last confirmation before execution   
-5. Remove owner   
+**1. Import owner key**   
+**2. Discoverability**   
+**3. Sign transaction – the last confirmation before execution**   
+**4. Sign transaction – not the last confirmation before execution**   
+**5. Remove owner**   
 
 ### 1. Import owner key   
 
