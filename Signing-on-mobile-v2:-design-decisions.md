@@ -133,4 +133,58 @@ The options were:
 
 Decision: options 1 – offer to import an owner after loading Safe and 2 – banner.   
 
+![](https://i.ibb.co/pzvZBrF/discoverability-final.png)   
 
+Reasoning:   
+* These options cover both new users and users who have Safes loaded.   
+* Straightforward and rather prominent.    
+* People have to dismiss the banner so they will most likely read it.    
+* Banner on assets tab was used in the legacy app to offer contract upgrade.    
+* There were 6 votes for option 1 and 4 votes for option 2.   
+
+### 8. When to offer to import an owner? Show only once or every time the user adds Safe?   
+
+Importing an owner is offered if no owner key has ever been added. Only offer once, don't show anything for subsequent Safes.   
+
+If the user already imported an owner key and is adding a new Safe, don’t offer to import an owner key.   
+
+If the user had a key imported in the past but removed it, don’t offer to import an owner key.   
+
+### 9. Allow to dismiss banner? How many times to show banner after it’s dismissed?   
+
+There is a ‘Close’ button. The banner is shown to users who already have a Safe **and** never imported an owner key **and** never dismissed the banner. Only show once.    
+
+### 10. Safe version   
+
+Rename ‘contract version’ to ‘Safe version’ in Safe settings.   
+
+![](https://i.ibb.co/M98XKws/safe-version.png)   
+
+Reasoning:   
+* One user didn’t know what a contract version is.   
+* In the web interface it’s called ‘Safe version’.   
+
+### 11. Explain what is fallback handler   
+
+Add link to help article in advanced app settings.   
+
+![](https://i.ibb.co/xm8C5nt/fallback-help.png)   
+
+Reasoning:   
+* One user didn’t know what fallback handler is.   
+
+### 12. Make section headers more prominent   
+
+Don’t use ‘Overline 2’ type style on Android and ‘Caption 2’ on iOS, use larger styles instead.   
+
+![](https://i.ibb.co/cLhn5jm/section-headers.png)   
+
+Reasoning:   
+* One user failed to connect ‘reverse record not set’ text with its section header ‘ENS name’.   
+
+## User tests – insights, changes after user tests   
+
+tbd    
+
+## Changes after release, metrics   
+tbd   
