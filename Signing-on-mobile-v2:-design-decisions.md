@@ -153,6 +153,7 @@ If the user had a key imported in the past but removed it, don’t offer to impo
 ### 9. Allow to dismiss banner? How many times to show banner after it’s dismissed?   
 
 There is a ‘Close’ button. The banner is shown to users who already have a Safe **and** never imported an owner key **and** never dismissed the banner. Only show once.    
+After an app update we can only detect whether an owner is imported at the moment. We don’t detect whether a key was imported and removed in the past. So if there is no owner imported at the moment of update the user will see the banner even when they have removed an owner in the past.   
 
 ### 10. Safe version   
 
