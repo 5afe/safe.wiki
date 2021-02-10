@@ -20,6 +20,7 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | transactions_details_advanced | Advanced (Transaction details) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813572-ecf58d00-9527-11ea-9caf-e7cd77b8fbc4.png" height="100" /></kbd> |  |
 | transactions_details_action |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/91849530-86be8280-ec5c-11ea-9689-bab413a4366f.png" height="100" /></kbd> |  |
 | transactions_details_action_list |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/91849630-a0f86080-ec5c-11ea-88f5-0a2857585708.png" height="100" /></kbd> |  |
+| transactions_reject |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/107526043-b97b8800-6bb7-11eb-9b4c-4ffd0e46f532.png" height="100" /></kbd> |  |
 | settings_app | App Settings (No Safe Loaded) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786901-9032ac00-9500-11ea-905c-1571282b599a.png" height="100" /></kbd> |  |
 | settings_app_advanced | App Settings (Advanced) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813576-ee26ba00-9527-11ea-8caa-e5172de477f6.png" height="100" /></kbd> |  |
 | settings_app_edit_fiat | Fiat Currency | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813577-ee26ba00-9527-11ea-95af-bc022d3bf0e5.png" height="100" /></kbd> |  |
