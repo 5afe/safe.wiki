@@ -119,7 +119,11 @@ User properties should be tracked with every single event.
 
 #### `user_transaction_confirmed` 
 
-- Triggered each time a transaction has been confirmed with the imported owner key.
+- Triggered each time a transaction has been confirmed with an imported owner key.
+
+### `user_transaction_rejected`
+
+- Triggered each time a transaction has been reject with an imported owner key.
 
 #### `user_banner_owner_skip`
 
