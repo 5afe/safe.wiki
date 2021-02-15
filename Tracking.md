@@ -113,6 +113,10 @@ User properties should be tracked with every single event.
 
 - Triggered each time after successfully importing an owner key.
 
+#### `user_key_deleted` 
+
+- Triggered each time after successfully deleting an owner key.
+
 ###### Params
 
 - `import_type` (String): `seed` or `key`
@@ -121,7 +125,7 @@ User properties should be tracked with every single event.
 
 - Triggered each time a transaction has been confirmed with an imported owner key.
 
-### `user_transaction_rejected`
+#### `user_transaction_rejected`
 
 - Triggered each time a transaction has been reject with an imported owner key.
 
