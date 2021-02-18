@@ -39,3 +39,4 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | owner_enter_name |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/107957110-6aab6500-6fa0-11eb-9962-cdc47a530c0d.png" height="100" /></kbd> |  |
 | owner_list |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/107957731-50be5200-6fa1-11eb-8168-833d021ececd.png" height="100" /></kbd><kbd><img src="https://user-images.githubusercontent.com/1380529/107957745-56b43300-6fa1-11eb-97f1-35a9fbf7e9ac.png" height="100" /></kbd> |  |
 | owner_edit_name |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/107964804-f7a6ec00-6fa9-11eb-8526-b1ff1f891757.png" height="100" /></kbd> |  |
+| owner_choose |  | <kbd><img src="https://images.zenhubusercontent.com/5c361cfa7727940fef83693b/b498cd83-38e3-48d0-8f79-387708f37d3a" height="100" /></kbd> |  |
