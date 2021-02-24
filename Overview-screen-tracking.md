@@ -26,6 +26,7 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | settings_app_edit_fiat | Fiat Currency | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813577-ee26ba00-9527-11ea-95af-bc022d3bf0e5.png" height="100" /></kbd> |  |
 | settings_app_support | Get In Touch | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813579-eebf5080-9527-11ea-834f-40e31d676aa0.png" height="100" /></kbd> |  |
 | settings_app_appearance | Appearance | <kbd><img src="https://user-images.githubusercontent.com/1380529/101650729-8f350f00-3a3c-11eb-8872-4bfc3781ec56.png" height="100" /></kbd> |  |
+| settings_app_passcode |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/109034651-24ed4b80-76c8-11eb-8155-74a14a766942.png" height="100" /></kbd><kbd><img src="https://user-images.githubusercontent.com/1380529/109034652-2585e200-76c8-11eb-8287-76187d76e420.png" height="100" /></kbd> |  |
 | settings_safe_no_safe | Settings (No Safe Loaded) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786900-8f9a1580-9500-11ea-88c3-e6a1dba33f70.png" height="100" /></kbd> |  |
 | settings_safe | Settings | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813582-eebf5080-9527-11ea-83fd-8cb3e233b74b.png" height="100" /></kbd> |  |
 | settings_safe_edit_name | Edit_Safe_Name | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813574-ed8e2380-9527-11ea-862c-6839ece3fed3.png" height="100" /></kbd> |  |
@@ -40,3 +41,9 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | owner_list |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/107957731-50be5200-6fa1-11eb-8168-833d021ececd.png" height="100" /></kbd><kbd><img src="https://user-images.githubusercontent.com/1380529/107957745-56b43300-6fa1-11eb-97f1-35a9fbf7e9ac.png" height="100" /></kbd> |  |
 | owner_edit_name |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/107964804-f7a6ec00-6fa9-11eb-8526-b1ff1f891757.png" height="100" /></kbd> |  |
 | owner_choose |  | <kbd><img src="https://images.zenhubusercontent.com/5c361cfa7727940fef83693b/b498cd83-38e3-48d0-8f79-387708f37d3a" height="100" /></kbd> |  |
+| passcode_create |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/109033754-4437a900-76c7-11eb-9b1d-c6af56b47a34.png" height="100" /></kbd><kbd><img src="https://user-images.githubusercontent.com/1380529/109033762-44d03f80-76c7-11eb-9ffc-fb6166b9f29c.png" height="100" /></kbd> |  |
+| passcode_create_repeat |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/109034423-ece60880-76c7-11eb-838d-6b5d03e0c2fb.png" height="100" /></kbd> |  |
+| passcode_change |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/109035917-629ea400-76c9-11eb-84c5-4ba15dea8b58.png" height="100" /></kbd> |  |
+| passcode_change_create |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/109034200-b01a1180-76c7-11eb-8fdd-749a0b997999.png" height="100" /></kbd> |  |
+| passcode_change_create_repeat |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/109035976-70542980-76c9-11eb-94e3-192c8dadf6ee.png" height="100" /></kbd> |  |
+| passcode_enter |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/109035687-2cf9bb00-76c9-11eb-9d2e-fb7c9efd7ede.png" height="100" /></kbd> |  |
