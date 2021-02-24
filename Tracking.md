@@ -95,6 +95,10 @@ User properties should be tracked with every single event.
 - Integer (Tracked as String though since Firebase only allows Strings for user properties.)
 - Should be the number of imported owner keys.
 
+### passcode_is_set
+
+- string, “true” or “false”
+
 
 ## Screen view tracking
 
@@ -144,3 +148,16 @@ User properties should be tracked with every single event.
 #### `user_onboarding_owner_import`
 
 - Triggered when clicking the `Import` during onboarding, after adding a Safe when asking users to import their owner key.
+
+
+#### `user_passcode_enabled`
+
+- Triggered every time the passcode was enabled
+
+#### `user_passcode_disabled`
+
+- Triggered every time the passcode was disabled
+
+#### `user_passcode_skipped`
+
+- Triggered every time the passcode was skipped on suggestion to set it up
