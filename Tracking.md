@@ -156,8 +156,13 @@ User properties should be tracked with every single event.
 
 #### `user_passcode_disabled`
 
-- Triggered every time the passcode was disabled
+- Triggered every time the passcode was disabled (not via reset)
 
 #### `user_passcode_skipped`
 
 - Triggered every time the passcode was skipped on suggestion to set it up
+
+
+#### `user_passcode_reset`
+
+- Triggered every time the passcode was reset (not via the disable function)
