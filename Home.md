@@ -29,6 +29,7 @@
 - [[How to get a failing Safe transaction on Rinkeby|How-to-get-a-failing-Safe-transaction-on-Rinkeby]]
 - [[How to deploy a mintable TestNFT|How-to-deploy-a-mintable-TestNFT]]
 - [Overview of different app versions](https://sites.google.com/gnosis.pm/safe/multisig-app)
+- [[How to create a new screen and upload to Zeplin|How-to-create-a-new-screen-and-upload-to-Zeplin]]
 
 ## Product design
 - [[Product design principles|Product-design-principles]]
