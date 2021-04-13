@@ -21,6 +21,7 @@
 - [[How do we determine the tx type|How-do-we-determine-the-tx-type]]
 - [[Transaction app types and mapping from json to UI layer]]
 - [[Bug priorities|Bug-priorities]]
+- [[How to handle service outages|Service-outage]]
 - [[Support rotation|Support-rotation]]
 
 ## Misc
