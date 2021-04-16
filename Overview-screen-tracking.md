@@ -47,3 +47,6 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | passcode_change_create |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/109034200-b01a1180-76c7-11eb-8fdd-749a0b997999.png" height="100" /></kbd> |  |
 | passcode_change_create_repeat |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/109035976-70542980-76c9-11eb-94e3-192c8dadf6ee.png" height="100" /></kbd> |  |
 | passcode_enter |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/109035687-2cf9bb00-76c9-11eb-9d2e-fb7c9efd7ede.png" height="100" /></kbd> |  |
+| update_deprecated |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/115019250-39281a80-9eb9-11eb-84c8-473f9975744f.png" height="100" /></kbd> |  |
+| update_deprecated_soon |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/115019257-3a594780-9eb9-11eb-97d7-908b3a697608.png" height="100" /></kbd> |  |
+| update_new_version |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/115019259-3af1de00-9eb9-11eb-9645-dc14bc1a7dd5.png" height="100" /></kbd> |  |
