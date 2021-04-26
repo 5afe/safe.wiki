@@ -6,3 +6,5 @@ Whenever you want to make an update:
 - Edit the sheet to your liking.
 - Run `removeExistingEvents`
 - Run `createNewEvents`
+
+Questions? Reach out to Tobi :-)
