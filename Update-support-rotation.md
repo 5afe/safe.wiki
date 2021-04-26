@@ -7,4 +7,4 @@ Whenever you want to make an update:
 - Run `removeExistingEvents`
 - Run `createNewEvents`
 
-Questions? Reach out to Tobi :-)
+Questions? Reach out to Tobi!
