@@ -35,6 +35,9 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | safe_receive | Receive | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813416-b881d100-9527-11ea-990d-15508012d2c9.png" height="100" /></kbd> |  |
 | safe_switch | Switch Safes (3 Safes) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813419-b9b2fe00-9527-11ea-99d7-e247a381f442.png" height="100" /></kbd> |  |
 | owner_info | Onboarding (signing on mobile) | <kbd><img src="https://user-images.githubusercontent.com/1380529/104753674-9bf20480-5758-11eb-8fc8-66df0f5aa84a.png" height="100" /></kbd> |  |
+| owner_generate_info |  |  |  |
+| owner_generate_success |  |  |  |
+| owner_options |  |  |  |
 | owner_enter_seed | Enter seed | <kbd><img src="https://user-images.githubusercontent.com/1380529/94897394-d24c9200-048f-11eb-97c2-fda8e52ad74a.png" height="100" /></kbd><kbd><img src="https://user-images.githubusercontent.com/1380529/94897401-d4165580-048f-11eb-974c-3468df2a195e.png" height="100" /></kbd> |  |
 | owner_select_account | Import owner - Select | <kbd><img src="https://user-images.githubusercontent.com/1380529/94897403-d4aeec00-048f-11eb-8af3-deb277d47e6b.png" height="100" /></kbd> |  |
 | owner_enter_name |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/107957110-6aab6500-6fa0-11eb-9962-cdc47a530c0d.png" height="100" /></kbd> |  |
