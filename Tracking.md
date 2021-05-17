@@ -95,6 +95,11 @@ User properties should be tracked with every single event.
 - Integer (Tracked as String though since Firebase only allows Strings for user properties.)
 - Should be the number of imported owner keys.
 
+#### `num_keys_generated`
+- Integer (Tracked as String though since Firebase only allows Strings for user properties.)
+- Should be the number of generated owner keys.
+
+
 ### passcode_is_set
 
 - string, “true” or “false”
@@ -116,14 +121,17 @@ User properties should be tracked with every single event.
 #### `user_key_imported` 
 
 - Triggered each time after successfully importing an owner key.
+- Params:
+  - `import_type` (String): `seed` or `key`
+
+#### `user_key_generated` 
+
+- Triggered each time after successfully generating an owner key.
 
 #### `user_key_deleted` 
 
 - Triggered each time after successfully deleting an owner key.
 
-###### Params
-
-- `import_type` (String): `seed` or `key`
 
 #### `user_transaction_confirmed` 
 
