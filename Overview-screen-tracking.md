@@ -36,7 +36,6 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | safe_switch | Switch Safes (3 Safes) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813419-b9b2fe00-9527-11ea-99d7-e247a381f442.png" height="100" /></kbd> |  |
 | owner_info | Onboarding (signing on mobile) | <kbd><img src="https://user-images.githubusercontent.com/1380529/104753674-9bf20480-5758-11eb-8fc8-66df0f5aa84a.png" height="100" /></kbd> |  |
 | owner_generate_info |  |  |  |
-| owner_generate_success |  |  |  |
 | owner_details |  |  |  |
 | owner_options |  |  |  |
 | owner_export_seed |  |  |  |
