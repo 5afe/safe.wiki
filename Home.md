@@ -32,6 +32,7 @@
 - [Overview of different app versions](https://sites.google.com/gnosis.pm/safe/multisig-app)
 - [[How to create a new screen and upload to Zeplin|How-to-create-a-new-screen-and-upload-to-Zeplin]]
 - [[Update support rotation|Update-support-rotation]]
+- [[How to get funds for L2/sidechains|How-to-get-funds-for-L2-sidechains]]
 
 ## Product design
 - [[Product design principles|Product-design-principles]]
