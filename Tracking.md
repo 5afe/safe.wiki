@@ -153,6 +153,7 @@ User properties should be tracked with every single event.
 
 #### `user_transaction_executed_walletconnect`
 
+- Triggered each time a transaction has been executed with a connected owner key.
 
 #### `user_banner_owner_skip`
 
