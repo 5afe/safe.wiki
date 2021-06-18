@@ -99,10 +99,12 @@ User properties should be tracked with every single event.
 - Integer (Tracked as String though since Firebase only allows Strings for user properties.)
 - Should be the number of generated owner keys.
 
+#### `num_keys_walletconnect`
+- Integer (Tracked as String though since Firebase only allows Strings for user properties.)
+- Should be the number of connected owner keys.
 
-### passcode_is_set
-
-- string, “true” or “false”
+#### `passcode_is_set`
+- String, “true” or “false”
 
 
 ## Screen view tracking
@@ -137,9 +139,20 @@ User properties should be tracked with every single event.
 
 - Triggered each time a transaction has been confirmed with an imported owner key.
 
+#### `user_transaction_confirmed_walletconnect`
+
+- Triggered each time a transaction has been confirmed with a connected owner key.
+
 #### `user_transaction_rejected`
 
-- Triggered each time a transaction has been reject with an imported owner key.
+- Triggered each time a transaction has been rejected with an imported owner key.
+
+#### `user_transaction_rejected_walletconnect`
+
+- Triggered each time a transaction has been rejected with a connected owner key.
+
+#### `user_transaction_executed_walletconnect`
+
 
 #### `user_banner_owner_skip`
 
@@ -179,7 +192,22 @@ User properties should be tracked with every single event.
 
 - Triggered every time the passcode was skipped on suggestion to set it up
 
-
 #### `user_passcode_reset`
 
 - Triggered every time the passcode was reset (not via the disable function)
+
+#### `user_owner_connected_installed_wallet`
+
+- Triggered every time an owner key was connected via installed wallet on device
+
+#### `user_owner_connected_external_wallet`
+
+- Triggered every time an owner key was connected via external wallet
+
+#### `user_dapp_connected_universal_link`
+
+- Triggered every time a dapp was connected via universal link on same device
+
+#### `user_dapp_connected_pasteboard`
+
+- Triggered every time a dapp was connected via a link in pasteboard on same device
