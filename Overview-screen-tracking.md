@@ -21,6 +21,8 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | transactions_details_action |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/91849530-86be8280-ec5c-11ea-9689-bab413a4366f.png" height="100" /></kbd> |  |
 | transactions_details_action_list |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/91849630-a0f86080-ec5c-11ea-88f5-0a2857585708.png" height="100" /></kbd> |  |
 | transactions_reject_confirmation |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/107526043-b97b8800-6bb7-11eb-9b4c-4ffd0e46f532.png" height="100" /></kbd> |  |
+| dapps |  |  |  |
+| dapps_no_safe |  |  |  |
 | settings_app | App Settings (No Safe Loaded) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81786901-9032ac00-9500-11ea-905c-1571282b599a.png" height="100" /></kbd> |  |
 | settings_app_advanced | App Settings (Advanced) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813576-ee26ba00-9527-11ea-8caa-e5172de477f6.png" height="100" /></kbd> |  |
 | settings_app_edit_fiat | Fiat Currency | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813577-ee26ba00-9527-11ea-95af-bc022d3bf0e5.png" height="100" /></kbd> |  |
@@ -31,6 +33,7 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | settings_safe | Settings | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813582-eebf5080-9527-11ea-83fd-8cb3e233b74b.png" height="100" /></kbd> |  |
 | settings_safe_edit_name | Edit_Safe_Name | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813574-ed8e2380-9527-11ea-862c-6839ece3fed3.png" height="100" /></kbd> |  |
 | settings_safe_advanced | Settings (Advanced) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813575-ed8e2380-9527-11ea-9caf-1079957fad5c.png" height="100" /></kbd> |  |
+| experimental |  |  |  |
 | camera | Camera | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813410-b6b80d80-9527-11ea-85f3-903c444e8744.png" height="100" /></kbd> |  |
 | safe_receive | Receive | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813416-b881d100-9527-11ea-990d-15508012d2c9.png" height="100" /></kbd> |  |
 | safe_switch | Switch Safes (3 Safes) | <kbd><img src="https://user-images.githubusercontent.com/1380529/81813419-b9b2fe00-9527-11ea-99d7-e247a381f442.png" height="100" /></kbd> |  |
@@ -46,6 +49,9 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | owner_list |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/107957731-50be5200-6fa1-11eb-8168-833d021ececd.png" height="100" /></kbd><kbd><img src="https://user-images.githubusercontent.com/1380529/107957745-56b43300-6fa1-11eb-97f1-35a9fbf7e9ac.png" height="100" /></kbd> |  |
 | owner_edit_name |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/107964804-f7a6ec00-6fa9-11eb-8526-b1ff1f891757.png" height="100" /></kbd> |  |
 | owner_choose |  | <kbd><img src="https://images.zenhubusercontent.com/5c361cfa7727940fef83693b/b498cd83-38e3-48d0-8f79-387708f37d3a" height="100" /></kbd> |  |
+| owner_walletconnect_info |  |  |  |
+| owner_walletconnect_options |  |  |  |
+| owner_walletconnect_qr_code |  |  |  |
 | passcode_create |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/109033754-4437a900-76c7-11eb-9b1d-c6af56b47a34.png" height="100" /></kbd><kbd><img src="https://user-images.githubusercontent.com/1380529/109033762-44d03f80-76c7-11eb-9ffc-fb6166b9f29c.png" height="100" /></kbd> |  |
 | passcode_create_repeat |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/109034423-ece60880-76c7-11eb-838d-6b5d03e0c2fb.png" height="100" /></kbd> |  |
 | passcode_change |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/109035917-629ea400-76c9-11eb-84c5-4ba15dea8b58.png" height="100" /></kbd> |  |
