@@ -33,6 +33,7 @@
 - [[How to create a new screen and upload to Zeplin|How-to-create-a-new-screen-and-upload-to-Zeplin]]
 - [[Update support rotation|Update-support-rotation]]
 - [[How to get funds for L2/sidechains|How-to-get-funds-for-L2-sidechains]]
+- [[How to recreate a Safe on a different network|How-to-recreate-a-Safe-on-a-different-network]]
 
 ## Product design
 - [[Product design principles|Product-design-principles]]
