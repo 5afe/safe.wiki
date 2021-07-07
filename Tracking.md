@@ -80,7 +80,7 @@ User properties should be tracked with every single event.
 
 #### `num_safes`
 - Integer (Tracked as String though since Firebase only allows Strings for user properties.)
-- Should be the number of Safes that the user has added on their device.
+- Should be the number of Safes that the user has added on their device, across all networks.
 - Number is 0 after fresh install
 - Number is increased when adding a Safe to the device
 - Number is decreased when removing a Safe from the device.
@@ -115,6 +115,10 @@ User properties should be tracked with every single event.
 - The screen name is set as event name with a `screen_` prefix. [[Overview screen tracking|Overview-screen-tracking]]
 - There is a [limit of 500](https://support.google.com/firebase/answer/9237506?hl=en) unique event names on Firebase, afterwards they get dropped ([Error code 8](https://firebase.google.com/docs/analytics/errors))
 - There are some [reserved names](https://support.google.com/firebase/answer/6317485) we cannot use.
+- Params:
+  - `network` (String): 
+    - `none` if the screen does not belong to a Safe of a specific network (e.g. app settings, launcher screens)
+    - Network name if the screen belongs to a Safe on a network (e.g. assets, tx list, tx details)
 
 ## User action tracking
 
@@ -212,3 +216,16 @@ User properties should be tracked with every single event.
 #### `user_dapp_connected_pasteboard`
 
 - Triggered every time a dapp was connected via a link in pasteboard on same device
+
+#### `user_safe_added`
+
+- Triggered every time a Safe was added to the app
+- Params:
+  - `network` (String): Network name
+
+
+#### `user_safe_removed`
+
+- Triggered every time a Safe was removed from the app
+- Params:
+  - `network` (String): Network name
