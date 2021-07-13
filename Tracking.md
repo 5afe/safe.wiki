@@ -106,6 +106,12 @@ User properties should be tracked with every single event.
 #### `passcode_is_set`
 - String, “true” or “false”
 
+#### `walletconnect_for_dapps_enabled`
+- String, “true” or “false”
+
+#### `walletconnect_for_keys_enabled`
+- String, “true” or “false”
+
 
 ## Screen view tracking
 
@@ -158,6 +164,14 @@ User properties should be tracked with every single event.
 #### `user_transaction_executed_walletconnect`
 
 - Triggered each time a transaction has been executed with a connected owner key.
+
+#### `incoming_transaction_confirmed`
+
+- Triggered each time an incoming WalletConnect transaction has been confirmed with an imported owner key.
+
+#### `incoming_transaction_confirmed_walletconnect`
+
+- Triggered each time an incoming WalletConnect transaction has been confirmed with a connected owner key.
 
 #### `user_banner_owner_skip`
 
@@ -216,6 +230,10 @@ User properties should be tracked with every single event.
 #### `user_dapp_connected_pasteboard`
 
 - Triggered every time a dapp was connected via a link in pasteboard on same device
+
+#### `user_dapp_connected_scan_button`
+
+- Triggered every time a dapp was connected via a scan button
 
 #### `user_safe_added`
 
