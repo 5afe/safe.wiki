@@ -61,5 +61,5 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | update_deprecated |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/115019250-39281a80-9eb9-11eb-84c8-473f9975744f.png" height="100" /></kbd> |  |
 | update_deprecated_soon |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/115019257-3a594780-9eb9-11eb-97d7-908b3a697608.png" height="100" /></kbd> |  |
 | update_new_version |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/115019259-3af1de00-9eb9-11eb-9645-dc14bc1a7dd5.png" height="100" /></kbd> |  |
-| walletconnect_incoming_transaction |  |  |  |
-| walletconnect_edit_parameters |  |  |  |
+| wc_incoming_transaction |  |  |  |
+| wc_edit_parameters |  |  |  |
