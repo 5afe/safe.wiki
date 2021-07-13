@@ -106,10 +106,10 @@ User properties should be tracked with every single event.
 #### `passcode_is_set`
 - String, “true” or “false”
 
-#### `walletconnect_for_dapps_enabled`
+#### `wc_for_dapps_enabled`
 - String, “true” or “false”
 
-#### `walletconnect_for_keys_enabled`
+#### `wc_for_keys_enabled`
 - String, “true” or “false”
 
 
