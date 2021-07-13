@@ -169,7 +169,7 @@ User properties should be tracked with every single event.
 
 - Triggered each time an incoming WalletConnect transaction has been confirmed with an imported owner key.
 
-#### `incoming_transaction_confirmed_walletconnect`
+#### `incoming_transaction_confirmed_wc`
 
 - Triggered each time an incoming WalletConnect transaction has been confirmed with a connected owner key.
 
