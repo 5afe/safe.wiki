@@ -122,7 +122,7 @@ User properties should be tracked with every single event.
 - There is a [limit of 500](https://support.google.com/firebase/answer/9237506?hl=en) unique event names on Firebase, afterwards they get dropped ([Error code 8](https://firebase.google.com/docs/analytics/errors))
 - There are some [reserved names](https://support.google.com/firebase/answer/6317485) we cannot use.
 - Params:
-  - `network` (String): 
+  - `chain_id` (String): 
     - `none` if the screen does not belong to a Safe of a specific network (e.g. app settings, launcher screens)
     - Network name if the screen belongs to a Safe on a network (e.g. assets, tx list, tx details)
 
@@ -239,11 +239,11 @@ User properties should be tracked with every single event.
 
 - Triggered every time a Safe was added to the app
 - Params:
-  - `network` (String): Network name
+  - `chain_id` (String): Network name
 
 
 #### `user_safe_removed`
 
 - Triggered every time a Safe was removed from the app
 - Params:
-  - `network` (String): Network name
+  - `chain_id` (String): Network name
