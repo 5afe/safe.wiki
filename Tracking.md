@@ -123,8 +123,10 @@ User properties should be tracked with every single event.
 - There are some [reserved names](https://support.google.com/firebase/answer/6317485) we cannot use.
 - Params:
   - `chain_id` (String): 
-    - `none` if the screen does not belong to a Safe of a specific network (e.g. app settings, launcher screens)
-    - Network name if the screen belongs to a Safe on a network (e.g. assets, tx list, tx details)
+    - `none` if the chain id is not known yet
+    - Chain identifier (e.g. `"1"` for mainnet) if it is already known:
+      - By default take it from the currently selected safe chain
+      - In the flow of adding a new safe specify it as the future safe chain id
 
 ## User action tracking
 
@@ -148,30 +150,44 @@ User properties should be tracked with every single event.
 #### `user_transaction_confirmed` 
 
 - Triggered each time a transaction has been confirmed with an imported owner key.
+- Params:
+  - `chain_id` (String): Network name
 
 #### `user_transaction_confirmed_walletconnect`
 
 - Triggered each time a transaction has been confirmed with a connected owner key.
+- Params:
+  - `chain_id` (String): Network name
 
 #### `user_transaction_rejected`
 
 - Triggered each time a transaction has been rejected with an imported owner key.
+- Params:
+  - `chain_id` (String): Network name
 
 #### `user_transaction_rejected_walletconnect`
 
 - Triggered each time a transaction has been rejected with a connected owner key.
+- Params:
+  - `chain_id` (String): Network name
 
 #### `user_transaction_executed_walletconnect`
 
 - Triggered each time a transaction has been executed with a connected owner key.
+- Params:
+  - `chain_id` (String): Network name
 
 #### `incoming_transaction_confirmed`
 
 - Triggered each time an incoming WalletConnect transaction has been confirmed with an imported owner key.
+- Params:
+  - `chain_id` (String): Network name
 
 #### `incoming_transaction_confirmed_wc`
 
 - Triggered each time an incoming WalletConnect transaction has been confirmed with a connected owner key.
+- Params:
+  - `chain_id` (String): Network name
 
 #### `user_banner_owner_skip`
 
@@ -226,14 +242,20 @@ User properties should be tracked with every single event.
 #### `user_dapp_connected_universal_link`
 
 - Triggered every time a dapp was connected via universal link on same device
+- Params:
+  - `chain_id` (String): Network name
 
 #### `user_dapp_connected_pasteboard`
 
 - Triggered every time a dapp was connected via a link in pasteboard on same device
+- Params:
+  - `chain_id` (String): Network name
 
 #### `user_dapp_connected_scan_button`
 
 - Triggered every time a dapp was connected via a scan button
+- Params:
+  - `chain_id` (String): Network name
 
 #### `user_safe_added`
 
