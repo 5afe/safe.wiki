@@ -63,3 +63,4 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | update_new_version |  | <kbd><img src="https://user-images.githubusercontent.com/1380529/115019259-3af1de00-9eb9-11eb-9645-dc14bc1a7dd5.png" height="100" /></kbd> |  |
 | wc_incoming_transaction |  |  |  |
 | wc_edit_parameters |  |  |  |
+| screen_owner_ledger_nano_x_info |  |  | Onboarding screen for adding ledger nano x device as owner key |
