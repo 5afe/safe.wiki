@@ -103,6 +103,10 @@ User properties should be tracked with every single event.
 - Integer (Tracked as String though since Firebase only allows Strings for user properties.)
 - Should be the number of connected owner keys.
 
+#### `num_keys_ledger_nano_x`
+- Integer (Tracked as String though since Firebase only allows Strings for user properties.)
+- Should be the number of Ledger Nano X owner keys.
+
 #### `passcode_is_set`
 - String, “true” or “false”
 
