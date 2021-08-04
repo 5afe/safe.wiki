@@ -163,6 +163,12 @@ User properties should be tracked with every single event.
 - Params:
   - `chain_id` (String): Chain id
 
+#### `user_transaction_confirmed_ledger_nano_x`
+
+- Triggered each time a transaction has been confirmed with a Ledger Nano X owner key.
+- Params:
+  - `chain_id` (String): Chain id
+
 #### `user_transaction_rejected`
 
 - Triggered each time a transaction has been rejected with an imported owner key.
