@@ -285,3 +285,6 @@ User properties should be tracked with every single event.
 - Triggered every time a Safe was removed from the app
 - Params:
   - `chain_id` (String): Chain id
+
+#### `user_ledger_nano_x_key_imported`
+- Triggered each time after successfully importing ledger nano x owner key.
