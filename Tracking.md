@@ -205,6 +205,12 @@ User properties should be tracked with every single event.
 - Params:
   - `chain_id` (String): Chain id
 
+#### `incoming_transaction_confirmed_ledger_nx`
+
+- Triggered each time an incoming WalletConnect transaction has been confirmed with a Ledger Nano X owner key.
+- Params:
+  - `chain_id` (String): Chain id
+
 #### `user_banner_owner_skip`
 
 - Triggered when clicking the `x` on the banner to ask users to import their owner key.
