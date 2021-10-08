@@ -30,6 +30,9 @@ Gnosis Safe dashboards on Dune are tagged with the label `Gnosis Safe`. There is
   - [Mainnet](https://datastudio.google.com/reporting/83f8c228-680e-4de2-aeff-11cc4c86cc86)
   - [xDai](https://datastudio.google.com/reporting/66e9971c-e892-4c3d-a64f-b720be74f1a3)
 
+## Custom dimensions
+There's a single custom dimension – `chain` – indicating the chain id of the viewed safe.
+
 ## Custom events
 
 - Wallet connected
