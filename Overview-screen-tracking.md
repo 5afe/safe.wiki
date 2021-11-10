@@ -67,3 +67,6 @@ Please note that screens are tracked as separate events with the `screen_` prefi
 | select_ledger_nano_x_device |  |  | Select ledger nano x device |
 | select_ledger_nano_x_key |  |  | Select ledger nano x key |
 | ledger_nano_x_enter_name |  |  | Enter name for ledger nano x key |
+| desktop_pairing |  |  | Desktop pairing screen |
+| dp_confirm_connection |  |  | Confirm connection with Safe web app screen |
+| dp_sign_request |  |  | Sign request from Safe web app screen |
