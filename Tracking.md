@@ -116,7 +116,7 @@ User properties should be tracked with every single event.
 #### `wc_for_dapps_enabled`
 - String, “true” or “false”
 
-#### `wc_for_keys_enabled`
+#### `desktop_pairing_enabled`
 - String, “true” or “false”
 
 
@@ -297,3 +297,23 @@ User properties should be tracked with every single event.
 
 #### `user_ledger_nano_x_key_imported`
 - Triggered each time after successfully importing ledger nano x owner key.
+
+### Desktop Pairing
+
+#### `dp_learn_more`
+- Triggered on opening learn more link on desktop pairing screen.
+
+#### `dp_connection_confirmed`
+- Triggered on confirming connection request from Safe web app.
+
+#### `dp_connection_rejected`
+- Triggered on rejecting connection request from Safe web app.
+
+#### `dp_sign_request_confirmed_phone_key`
+- Triggered on confirming signing request from Safe web app with phone key.
+
+#### `dp_sign_request_confirmed_ledger_nx`
+- Triggered on confirming signing request from Safe web app with Ledger Nano X key.
+
+#### `dp_sign_request_rejected`
+- Triggered on confirming rejecting request from Safe web app.
