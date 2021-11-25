@@ -317,3 +317,14 @@ User properties should be tracked with every single event.
 
 #### `dp_sign_request_rejected`
 - Triggered on confirming rejecting request from Safe web app.
+
+### Add Delegate for Push Notifications for Ledger & Wallet Connect keys
+
+| event | meaning |
+|---|---|
+|screen_delegate_ledger_nano_x| 'add delegate' screen shown after adding ledger |
+|screen_delegate_walletconnect| 'add delegate' screen shown after wallet connect |
+|user_start_add_delegate| User started to add delegate key|
+|user_skip_add_delegate| User skipped adding delegate key for push notifications|
+|user_success_add_delegate| Delegate key added successfully |
+|user_failed_add_delegate| Delegate key process failed|
